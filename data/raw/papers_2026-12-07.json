@@ -1,0 +1,166 @@
+[
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.06901v1",
+    "title": "Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs",
+    "abstract": "Embodied agents must decide when explicit reasoning improves an action, and then carry out the action the reasoning states. Driving vision-language-action models (VLAs) write their reasoning as a chain of thought (CoT) before they output a trajectory, yet always using CoT yields small gains over never using it and can even degrade driving performance. Across six VLAs, we find that CoT improves driving performance when the car must act, such as passing a stopped car or taking a turn, and degrades it when the car should keep going in its lane. CoT degrades driving performance for two reasons: the CoT can be wrong, or the trajectory can fail to `listen' to a right CoT. We train a router, Clutch, that decides whether to execute the trajectory generated with CoT or the one generated without it, so that the car does not act on a wrong CoT. The trajectory fails to listen because its decoder learns to rely on the high-dimensional sensor input, which predicts the driver's action in most scenes. Counterfactual supervision removes this shortcut: we train the decoder on CoTs that state a different action, each paired with a trajectory that carries it out. Clutch outperforms always and never using CoT for every VLA in every evaluation and achieves over $7\\times$ the gain of a prior router. With counterfactual supervision, CoT improves driving performance over $4\\times$ more when the car must act, and Clutch achieves its largest closed-loop gain. These findings echo a lesson from human cognition: the value of reasoning depends on both its influence on action and the judgment to use it selectively.",
+    "authors": [
+      "Jacob Yeung",
+      "Wenyuan Zhang",
+      "Nadine Chang",
+      "Michael J. Tarr",
+      "Deva Ramanan",
+      "Jose M. Alvarez",
+      "Pichao Wang",
+      "Ke Chen"
+    ],
+    "published": "2026-12-04T05:39:16+00:00",
+    "updated": "2026-12-04T05:39:16+00:00",
+    "url": "http://arxiv.org/abs/2612.06901v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06901v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.06860v1",
+    "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+    "abstract": "Open-ended applications involve tasks and scenarios that cannot be exhaustively specified in advance. Robots must therefore autonomously formulate and jointly execute new motion requirements. Existing vision-language-action (VLA) and world-action models (WAMs) struggle to generalize to motions beyond their training distributions. Robot-Use Agents (RUAs) leveraging vision-language models (VLMs) expand robots' ability to formulate and execute motions. However, their interfaces rely on predefined skills, programmatic control, or specific motion representations, limiting unified specification of objectives and constraints across controlled entities and physical quantities, and continuous adjustment during execution. We propose SpecMotion, an open-ended motion control framework built around parameterized motion specifications (PMS), extending foundation-model generalization to motion control. PMS uses a six-dimensional structure to specify and combine fine-grained behaviors. The unified motion solver coordinates specifications through a common evaluation interface and receding-horizon optimization. Hierarchical motion refinement (HMR) uses per-specification execution residuals to adjust internal solver targets through rule-based compensation and triggers VLM-based reconstruction of specifications and their temporal organization when local adjustments cease to improve execution. Experiments show that SpecMotion enables VLMs to autonomously specify and execute complex control objectives in a zero-shot setting, achieving a goal success rate 43 percentage points higher than the strongest baseline in complex open-ended tasks and demonstrating strong cross-task and cross-scene adaptability on public manipulation benchmarks. Real-robot experiments validate fine-grained contact manipulation, multi-part coordinated control, and support for newly introduced constraints during execution.",
+    "authors": [
+      "Banghai Zhang",
+      "Borui Xu",
+      "Wenyuan Shao",
+      "Xiaoyu Ma",
+      "Hantao Mei",
+      "Lianyu Hu",
+      "Zhanxi Wang",
+      "Yang Liu"
+    ],
+    "published": "2026-12-04T04:42:36+00:00",
+    "updated": "2026-12-04T04:42:36+00:00",
+    "url": "http://arxiv.org/abs/2612.06860v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06860v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.06850v1",
+    "title": "CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization",
+    "abstract": "Vision-Language-Action (VLA) policies trained on task demonstrations generate action chunks from observations. After partial execution, the remaining actions form a tail reflecting planned future motion, and the VLA replans by generating a new chunk from updated observations. However, the generated actions can collide with obstacles introduced at inference time. Inference-time action correction modifies these actions to reduce collision risk, but excessive correction can disrupt task motion. Task continuation also depends on action generation at subsequent replanning steps. We present CoRGI, a framework for flow-based VLAs that connects adaptive collision correction during generation with tail-conditioned latent initialization at the next replanning step. Adaptive Collision Guidance (ACG) adjusts correction strength using predicted distances between robot and obstacle surfaces, limiting unnecessary changes to task motion. Tail-to-Latent Initialization (TLI) predicts the next chunk's initial latent from the tail and current features from the VLA's vision-language module. The frozen VLA generates actions from this initialization to support task continuation. CoRGI achieves the highest average Safe Success Rate among evaluated methods on SafeLIBERO and LIBERO-Safety, and demonstrates its feasibility on a real PiPER robot. Our project page is available at https://sglab.kaist.ac.kr/CoRGI",
+    "authors": [
+      "Jumin Lee",
+      "Taeyeon Kim",
+      "Sebin Lee",
+      "Taegeun Yang",
+      "Youngju Na",
+      "Sung-eui Yoon"
+    ],
+    "published": "2026-12-04T04:29:14+00:00",
+    "updated": "2026-12-04T04:29:14+00:00",
+    "url": "http://arxiv.org/abs/2612.06850v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06850v1",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.06802v1",
+    "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+    "abstract": "Flow-matching Vision-Language-Action (VLA) models largely address 3D grounding, fast denoising, and execution cadence in isolation: external 3D modules add latency and complicate short post-training, while few-step denoising hits a Vision-Language Model (VLM) prefill bottleneck under fixed horizons. We propose GRACE-VLA, a unified geometric guidance framework in which a single observation-only 20-step forward-kinematics anchor--learned in 3,000 frozen-VLM steps without depth encoders or flow distillation--jointly guides high-precision contact manipulation, few-step flow generation, and adaptive execution. Injected via a zero-initialized additive residual, this 3D anchor sharpens contact precision and guides few-step denoising from the first Euler step; at inference, a lightweight CPU HorizonRouterMLP reuses the same anchor with the step-1 Euler draft to shorten horizons near contact and lengthen them in free space. Across SmolVLA and $π_{0.5}$, GRACE-VLA ranks first in overall success among five baselines on $π_{0.5}$ RoboMimic with negligible head overhead and improves four-seed Square success by +5.25 pp. On ToolHang's 1.25 mm per-side clearance, zero-shot LIBERO-calibrated HorizonRouterMLP sustains +13.50 pp over fixed $h=10$ across four SmolVLA seeds while cutting VLM calls by over a third, and on default-seed Clean LIBERO $π_{0.5}$ reaches 5.52x speedup and 211.1 Hz amortized throughput at 98.25% success rate (100% on LIBERO-Long) on a single RTX 4090.",
+    "authors": [
+      "Zhuolun Zhong",
+      "Yaolin Wang",
+      "Fengyuan Zuo",
+      "Minquan Zhang",
+      "Runchen Lin",
+      "Qixiang Jiang",
+      "Hao Li"
+    ],
+    "published": "2026-12-04T03:42:44+00:00",
+    "updated": "2026-12-04T03:42:44+00:00",
+    "url": "http://arxiv.org/abs/2612.06802v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06802v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.06775v1",
+    "title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
+    "abstract": "A robot can get better at a task while the procedure that teaches it remains fixed. Recursive self-improvement raises a further question. Can experience change how the robot conducts its next learning experiment, and does the change yield more learning for the same resources? This survey examines that question across robot policies, skill libraries, reward and curriculum design, agent-written training code, and hardware redesign. It traces each reported gain to the artifact that changed, the environment that supplied feedback, and the comparison used to evaluate it. Physical experiments show that robots can collect targeted experience, reuse repairs, and improve policies through repeated trials. Simulated studies offer stronger controls over inheritance, retries, and revisions to the improvement procedure itself. One direct test found that a revised procedure produced useful controllers more often, but its advantage remained unresolved across independent runs. We outline a paired experimental design that measures the value of inherited procedures while accounting for robot time, resets, human assistance, and regression on earlier tasks.",
+    "authors": [
+      "Zhaoqing He",
+      "Hang Li",
+      "Xian Pu",
+      "Li Wang"
+    ],
+    "published": "2026-12-04T03:17:19+00:00",
+    "updated": "2026-12-04T03:17:19+00:00",
+    "url": "http://arxiv.org/abs/2612.06775v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06775v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.06747v1",
+    "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
+    "abstract": "Long-horizon robotic manipulation often depends on past events that are no longer observable, yet the evidence required to resolve them varies across decisions. Existing memory approaches either compress or preselect interaction history (\\ie, keyframes), potentially discarding details needed later, or repeatedly invoke a costly vision-language model (VLM) planner to search past observations. We propose \\textbf{DrillMem}, a framework for decision model-based progressive retrieval that decouples memory inspection from high-level planning. DrillMem retains interaction history in an event-aligned hierarchy, comprising event summaries (L1), object and action records with keyframes (L2), and full event videos (L3). Guided by unresolved information needs tracked in working memory, a lightweight Memory Driller locates relevant events and progressively retrieves finer-grained evidence only when necessary, stopping when the evidence is judged sufficient for the next decision or the retrieval budget is exhausted. The resulting compact evidence packet is provided to the VLM planner in a single planning call to direct a frozen vision-language-action (VLA) policy. Across five-seed evaluations on RoboMemArena, DrillMem achieves the highest task and cumulative success rates, improving task success by 5.4--11.6 percentage points over full-context and direct search-tool baselines while cutting total planning latency by 41.2\\%--59.6\\% and 21.7\\%--64.5\\%, respectively. These results show the benefits of matching memory granularity to decision needs while reducing costly planner calls.",
+    "authors": [
+      "Haoyue Zhang",
+      "Xuanzhi Feng",
+      "Hanyong Wang",
+      "Ruolan Jiao",
+      "Weiheng Gao",
+      "Yongjiang Liu",
+      "Xiaoyi Pang",
+      "Jingcai Guo",
+      "Jie Zhang",
+      "Song Guo"
+    ],
+    "published": "2026-12-04T02:53:02+00:00",
+    "updated": "2026-12-04T02:53:02+00:00",
+    "url": "http://arxiv.org/abs/2612.06747v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06747v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.06717v1",
+    "title": "RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion",
+    "abstract": "Enhancing reconstruction performance on real data is essential for driving the practical deployment of CASSI in real-world scenes. Existing methods are mainly developed and evaluated under compression-only simulation protocols with limited noise modeling, leaving key imaging-induced degradations in real systems insufficiently considered, which results in a substantial simulation-to-real performance gap. To narrow this gap, we first develop a real-world degradation pipeline that jointly models both compression- and imaging-induced degradations. Building upon this, we introduce RealCASSI, a physics-guided generative unfolding framework that formulates measurement prior and physics structural prior within a learnable optimization. In detail, physics structural prior is derived from a one-step Stable Diffusion model to embody RealCASSI with delicate and realistic structures. Furthermore, we design a Physics-Guided Structural Fusion module that leverages the physical coded mask to adaptively fuse diffusion-based structural details and spectral correlations. In addition, an Unfolding-aware Perceptual Optimization strategy is introduced to progressively enhance each unfolding stage. Finally, we construct RealCASSI-Benchmark based on this pipeline to enable controlled evaluation under realistic CASSI degradations. Extensive indoor and outdoor experiments in both the spatial and spectral domains demonstrate that RealCASSI achieves high-fidelity reconstruction on real measurements, while RealCASSI-Benchmark provides a reliable evaluation protocol and reproducible baselines for future real-world CASSI research.",
+    "authors": [
+      "Yihong Leng",
+      "Siming Zheng",
+      "Jinwei Chen",
+      "Bo Li",
+      "Jiaojiao Li",
+      "Peng-Tao Jiang"
+    ],
+    "published": "2026-12-04T02:21:18+00:00",
+    "updated": "2026-12-04T02:21:18+00:00",
+    "url": "http://arxiv.org/abs/2612.06717v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06717v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV"
+  }
+]
