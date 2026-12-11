@@ -1,7 +1,7 @@
 {
-  "title": "具身智能中文日报｜2026-12-10",
-  "date": "2026-12-10",
-  "subtitle": "聚焦VLA、Sim2Real、机器人基础模型，追踪论文、开源项目与产业动态。",
+  "title": "具身智能中文日报｜2026-12-11",
+  "date": "2026-12-11",
+  "subtitle": "聚焦VLA、Sim2Real、人形机器人，追踪论文、开源项目与产业动态。",
   "theme": "tech-dark",
   "accent_color": "#4F8CFF",
   "tags": [
@@ -18,7 +18,7 @@
   "executive_summary": [
     {
       "title": "核心结论 1",
-      "content": "本次采集得到论文 20 篇、GitHub 项目 20 个、行业/公司动态 15 条。",
+      "content": "本次采集得到论文 20 篇、GitHub 项目 20 个、行业/公司动态 17 条。",
       "card_type": "核心摘要卡",
       "importance_score": 96,
       "tags": [
@@ -59,32 +59,34 @@
   ],
   "papers": [
     {
-      "title": "论文 1：具身智能评测与数据集",
-      "reason": "该论文与具身智能评测与数据集相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
+      "title": "论文 1：机器人操作与抓取",
+      "reason": "该论文与机器人操作与抓取相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
       "highlights": [
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.15352v1",
+      "source_url": "http://arxiv.org/abs/2612.17331v1",
       "card_type": "重点论文卡",
       "importance_score": 94,
       "tags": [
-        "具身智能"
+        "具身智能",
+        "机器人"
       ]
     },
     {
-      "title": "论文 2：视觉-语言-动作模型",
-      "reason": "该论文与视觉-语言-动作模型相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
+      "title": "论文 2：人形机器人控制",
+      "reason": "该论文与人形机器人控制相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
       "highlights": [
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.15351v1",
+      "source_url": "http://arxiv.org/abs/2612.17317v1",
       "card_type": "重点论文卡",
-      "importance_score": 91,
+      "importance_score": 95,
       "tags": [
         "具身智能",
-        "机器人视觉"
+        "人形机器人",
+        "机器人"
       ]
     },
     {
@@ -94,7 +96,7 @@
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.15307v1",
+      "source_url": "http://arxiv.org/abs/2612.17239v1",
       "card_type": "重点论文卡",
       "importance_score": 91,
       "tags": [
@@ -109,7 +111,7 @@
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.15277v1",
+      "source_url": "http://arxiv.org/abs/2612.17206v1",
       "card_type": "重点论文卡",
       "importance_score": 85,
       "tags": [
@@ -118,18 +120,18 @@
       ]
     },
     {
-      "title": "论文 5：机器人操作与抓取",
-      "reason": "该论文与机器人操作与抓取相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
+      "title": "论文 5：仿真到真实迁移",
+      "reason": "该论文与仿真到真实迁移相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
       "highlights": [
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.15254v1",
+      "source_url": "http://arxiv.org/abs/2612.17195v1",
       "card_type": "重点论文卡",
-      "importance_score": 82,
+      "importance_score": 85,
       "tags": [
         "具身智能",
-        "机器人"
+        "Sim2Real"
       ]
     }
   ],
@@ -137,7 +139,7 @@
     {
       "name": "Genesis-Embodied-AI/genesis-world",
       "summary": "该项目可能聚焦仿真到真实迁移，主要语言为 Python。",
-      "why_follow": "仓库星标数约为 30403，可用于观察开源社区对仿真到真实迁移的实现方向。",
+      "why_follow": "仓库星标数约为 30406，可用于观察开源社区对仿真到真实迁移的实现方向。",
       "source_url": "https://github.com/Genesis-Embodied-AI/genesis-world",
       "card_type": "开源项目卡",
       "importance_score": 93,
@@ -149,7 +151,7 @@
     {
       "name": "Octoday-Hub/Embodied-AI",
       "summary": "该项目可能聚焦人形机器人控制，主要语言为 未知。",
-      "why_follow": "仓库星标数约为 3348，可用于观察开源社区对人形机器人控制的实现方向。",
+      "why_follow": "仓库星标数约为 3350，可用于观察开源社区对人形机器人控制的实现方向。",
       "source_url": "https://github.com/Octoday-Hub/Embodied-AI",
       "card_type": "开源项目卡",
       "importance_score": 91,
@@ -162,7 +164,7 @@
     {
       "name": "YanjieZe/awesome-humanoid-robot-learning",
       "summary": "该项目可能聚焦人形机器人控制，主要语言为 Python。",
-      "why_follow": "仓库星标数约为 2929，可用于观察开源社区对人形机器人控制的实现方向。",
+      "why_follow": "仓库星标数约为 2930，可用于观察开源社区对人形机器人控制的实现方向。",
       "source_url": "https://github.com/YanjieZe/awesome-humanoid-robot-learning",
       "card_type": "开源项目卡",
       "importance_score": 88,
@@ -200,35 +202,35 @@
   ],
   "industry_updates": [
     {
-      "title": "行业动态 1：视觉-语言-动作模型",
+      "title": "行业动态 1：人形机器人控制",
+      "summary": "该动态与人形机器人控制相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
+      "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
+      "source_url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "card_type": "行业动态卡",
+      "importance_score": 90,
+      "tags": [
+        "具身智能",
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "title": "行业动态 2：视觉-语言-动作模型",
       "summary": "该动态与视觉-语言-动作模型相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
       "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+      "source_url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
       "card_type": "行业动态卡",
-      "importance_score": 86,
+      "importance_score": 83,
       "tags": [
         "具身智能",
         "机器人视觉"
       ]
     },
     {
-      "title": "行业动态 2：机器人基础模型",
-      "summary": "该动态与机器人基础模型相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
-      "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
-      "card_type": "行业动态卡",
-      "importance_score": 88,
-      "tags": [
-        "具身智能",
-        "机器人基础模型",
-        "机器人"
-      ]
-    },
-    {
       "title": "行业动态 3：视觉-语言-动作模型",
       "summary": "该动态与视觉-语言-动作模型相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
       "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+      "source_url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
       "card_type": "行业动态卡",
       "importance_score": 80,
       "tags": [
@@ -237,28 +239,27 @@
       ]
     },
     {
-      "title": "行业动态 4：人形机器人控制",
-      "summary": "该动态与人形机器人控制相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
+      "title": "行业动态 4：机器人操作与抓取",
+      "summary": "该动态与机器人操作与抓取相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
       "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
-      "card_type": "行业动态卡",
-      "importance_score": 81,
-      "tags": [
-        "具身智能",
-        "人形机器人",
-        "机器人"
-      ]
-    },
-    {
-      "title": "行业动态 5：仿真到真实迁移",
-      "summary": "该动态与仿真到真实迁移相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
-      "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+      "source_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "card_type": "行业动态卡",
       "importance_score": 77,
       "tags": [
         "具身智能",
-        "Sim2Real"
+        "机器人"
+      ]
+    },
+    {
+      "title": "行业动态 5：视觉-语言-动作模型",
+      "summary": "该动态与视觉-语言-动作模型相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
+      "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
+      "source_url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+      "card_type": "行业动态卡",
+      "importance_score": 74,
+      "tags": [
+        "具身智能",
+        "机器人视觉"
       ]
     }
   ],
@@ -353,39 +354,39 @@
   ],
   "sources": [
     {
-      "name": "论文 1：具身智能评测与数据集",
-      "url": "http://arxiv.org/abs/2612.15352v1",
+      "name": "论文 1：机器人操作与抓取",
+      "url": "http://arxiv.org/abs/2612.17331v1",
       "type": "论文",
       "card_type": "来源链接卡",
       "importance_score": 78
     },
     {
-      "name": "论文 2：视觉-语言-动作模型",
-      "url": "http://arxiv.org/abs/2612.15351v1",
+      "name": "论文 2：人形机器人控制",
+      "url": "http://arxiv.org/abs/2612.17317v1",
       "type": "论文",
       "card_type": "来源链接卡",
-      "importance_score": 75
+      "importance_score": 79
     },
     {
       "name": "论文 3：仿真到真实迁移",
-      "url": "http://arxiv.org/abs/2612.15307v1",
+      "url": "http://arxiv.org/abs/2612.17239v1",
       "type": "论文",
       "card_type": "来源链接卡",
       "importance_score": 75
     },
     {
       "name": "论文 4：视觉-语言-动作模型",
-      "url": "http://arxiv.org/abs/2612.15277v1",
+      "url": "http://arxiv.org/abs/2612.17206v1",
       "type": "论文",
       "card_type": "来源链接卡",
       "importance_score": 69
     },
     {
-      "name": "论文 5：机器人操作与抓取",
-      "url": "http://arxiv.org/abs/2612.15254v1",
+      "name": "论文 5：仿真到真实迁移",
+      "url": "http://arxiv.org/abs/2612.17195v1",
       "type": "论文",
       "card_type": "来源链接卡",
-      "importance_score": 66
+      "importance_score": 69
     },
     {
       "name": "Genesis-Embodied-AI/genesis-world",
@@ -423,36 +424,36 @@
       "importance_score": 60
     },
     {
-      "name": "行业动态 1：视觉-语言-动作模型",
-      "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+      "name": "行业动态 1：人形机器人控制",
+      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
       "type": "行业动态",
       "card_type": "来源链接卡",
       "importance_score": 60
     },
     {
-      "name": "行业动态 2：机器人基础模型",
-      "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+      "name": "行业动态 2：视觉-语言-动作模型",
+      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
       "type": "行业动态",
       "card_type": "来源链接卡",
       "importance_score": 60
     },
     {
       "name": "行业动态 3：视觉-语言-动作模型",
-      "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
       "type": "行业动态",
       "card_type": "来源链接卡",
       "importance_score": 60
     },
     {
-      "name": "行业动态 4：人形机器人控制",
-      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "name": "行业动态 4：机器人操作与抓取",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "type": "行业动态",
       "card_type": "来源链接卡",
       "importance_score": 60
     },
     {
-      "name": "行业动态 5：仿真到真实迁移",
-      "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+      "name": "行业动态 5：视觉-语言-动作模型",
+      "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
       "type": "行业动态",
       "card_type": "来源链接卡",
       "importance_score": 60
