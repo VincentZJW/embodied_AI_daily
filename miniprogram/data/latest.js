@@ -1,7 +1,7 @@
 const latestArticle = {
-  "title": "具身智能中文日报｜2026-12-17",
-  "date": "2026-12-17",
-  "subtitle": "聚焦VLA、Sim2Real、人形机器人，追踪论文、开源项目与产业动态。",
+  "title": "具身智能中文日报｜2026-12-18",
+  "date": "2026-12-18",
+  "subtitle": "聚焦VLA、Sim2Real、Diffusion Policy，追踪论文、开源项目与产业动态。",
   "theme": "tech-dark",
   "accent_color": "#4F8CFF",
   "tags": [
@@ -18,7 +18,7 @@ const latestArticle = {
   "executive_summary": [
     {
       "title": "核心结论 1",
-      "content": "本次采集得到论文 20 篇、GitHub 项目 20 个、行业/公司动态 17 条。",
+      "content": "本次采集得到论文 20 篇、GitHub 项目 20 个、行业/公司动态 5 条。",
       "card_type": "核心摘要卡",
       "importance_score": 96,
       "tags": [
@@ -65,7 +65,7 @@ const latestArticle = {
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.25144v1",
+      "source_url": "http://arxiv.org/abs/2612.27056v1",
       "card_type": "重点论文卡",
       "importance_score": 97,
       "tags": [
@@ -74,33 +74,33 @@ const latestArticle = {
       ]
     },
     {
-      "title": "论文 2：仿真到真实迁移",
-      "reason": "该论文与仿真到真实迁移相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
+      "title": "论文 2：具身智能评测与数据集",
+      "reason": "该论文与具身智能评测与数据集相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
       "highlights": [
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.25122v1",
-      "card_type": "重点论文卡",
-      "importance_score": 94,
-      "tags": [
-        "具身智能",
-        "Sim2Real"
-      ]
-    },
-    {
-      "title": "论文 3：仿真到真实迁移",
-      "reason": "该论文与仿真到真实迁移相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
-      "highlights": [
-        "已从 arXiv API 合规获取元数据。",
-        "当前为规则摘要，未进行深度语义翻译。"
-      ],
-      "source_url": "http://arxiv.org/abs/2612.25045v1",
+      "source_url": "http://arxiv.org/abs/2612.27022v1",
       "card_type": "重点论文卡",
       "importance_score": 91,
       "tags": [
+        "具身智能"
+      ]
+    },
+    {
+      "title": "论文 3：扩散策略机器人控制",
+      "reason": "该论文与扩散策略机器人控制相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
+      "highlights": [
+        "已从 arXiv API 合规获取元数据。",
+        "当前为规则摘要，未进行深度语义翻译。"
+      ],
+      "source_url": "http://arxiv.org/abs/2612.26898v1",
+      "card_type": "重点论文卡",
+      "importance_score": 88,
+      "tags": [
         "具身智能",
-        "Sim2Real"
+        "Diffusion Policy",
+        "机器人"
       ]
     },
     {
@@ -110,7 +110,7 @@ const latestArticle = {
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.24998v1",
+      "source_url": "http://arxiv.org/abs/2612.26856v1",
       "card_type": "重点论文卡",
       "importance_score": 85,
       "tags": [
@@ -119,18 +119,18 @@ const latestArticle = {
       ]
     },
     {
-      "title": "论文 5：视觉-语言-动作模型",
-      "reason": "该论文与视觉-语言-动作模型相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
+      "title": "论文 5：机器人操作与抓取",
+      "reason": "该论文与机器人操作与抓取相关，建议配置 OpenAI API Key 后生成更准确的中文精读摘要。",
       "highlights": [
         "已从 arXiv API 合规获取元数据。",
         "当前为规则摘要，未进行深度语义翻译。"
       ],
-      "source_url": "http://arxiv.org/abs/2612.24999v1",
+      "source_url": "http://arxiv.org/abs/2612.26796v1",
       "card_type": "重点论文卡",
       "importance_score": 82,
       "tags": [
         "具身智能",
-        "机器人视觉"
+        "机器人"
       ]
     }
   ],
@@ -138,7 +138,7 @@ const latestArticle = {
     {
       "name": "Genesis-Embodied-AI/genesis-world",
       "summary": "该项目可能聚焦仿真到真实迁移，主要语言为 Python。",
-      "why_follow": "仓库星标数约为 30447，可用于观察开源社区对仿真到真实迁移的实现方向。",
+      "why_follow": "仓库星标数约为 30456，可用于观察开源社区对仿真到真实迁移的实现方向。",
       "source_url": "https://github.com/Genesis-Embodied-AI/genesis-world",
       "card_type": "开源项目卡",
       "importance_score": 93,
@@ -163,7 +163,7 @@ const latestArticle = {
     {
       "name": "zchoi/Awesome-Embodied-Robotics-and-Agent",
       "summary": "该项目可能聚焦视觉-语言-动作模型，主要语言为 未知。",
-      "why_follow": "仓库星标数约为 1937，可用于观察开源社区对视觉-语言-动作模型的实现方向。",
+      "why_follow": "仓库星标数约为 1938，可用于观察开源社区对视觉-语言-动作模型的实现方向。",
       "source_url": "https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent",
       "card_type": "开源项目卡",
       "importance_score": 84,
@@ -175,7 +175,7 @@ const latestArticle = {
     {
       "name": "zjwzcx/Awesome-Astra-Embodied-AI",
       "summary": "该项目可能聚焦人形机器人控制，主要语言为 未知。",
-      "why_follow": "仓库星标数约为 1259，可用于观察开源社区对人形机器人控制的实现方向。",
+      "why_follow": "仓库星标数约为 1261，可用于观察开源社区对人形机器人控制的实现方向。",
       "source_url": "https://github.com/zjwzcx/Awesome-Astra-Embodied-AI",
       "card_type": "开源项目卡",
       "importance_score": 85,
@@ -188,7 +188,7 @@ const latestArticle = {
     {
       "name": "DravenALG/awesome-rua-vla-wam",
       "summary": "该项目可能聚焦视觉-语言-动作模型，主要语言为 未知。",
-      "why_follow": "仓库星标数约为 1102，可用于观察开源社区对视觉-语言-动作模型的实现方向。",
+      "why_follow": "仓库星标数约为 1103，可用于观察开源社区对视觉-语言-动作模型的实现方向。",
       "source_url": "https://github.com/DravenALG/awesome-rua-vla-wam",
       "card_type": "开源项目卡",
       "importance_score": 78,
@@ -203,7 +203,7 @@ const latestArticle = {
       "title": "行业动态 1：人形机器人控制",
       "summary": "该动态与人形机器人控制相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
       "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+      "source_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
       "card_type": "行业动态卡",
       "importance_score": 90,
       "tags": [
@@ -213,52 +213,52 @@ const latestArticle = {
       ]
     },
     {
-      "title": "行业动态 2：视觉-语言-动作模型",
-      "summary": "该动态与视觉-语言-动作模型相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
+      "title": "行业动态 2：仿真到真实迁移",
+      "summary": "该动态与仿真到真实迁移相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
       "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "card_type": "行业动态卡",
-      "importance_score": 83,
+      "importance_score": 86,
       "tags": [
         "具身智能",
-        "机器人视觉"
+        "Sim2Real"
       ]
     },
     {
-      "title": "行业动态 3：人形机器人控制",
-      "summary": "该动态与人形机器人控制相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
+      "title": "行业动态 3：机器人基础模型",
+      "summary": "该动态与机器人基础模型相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
       "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "source_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "card_type": "行业动态卡",
-      "importance_score": 84,
+      "importance_score": 85,
       "tags": [
         "具身智能",
-        "人形机器人",
+        "机器人基础模型",
         "机器人"
       ]
     },
     {
-      "title": "行业动态 4：人形机器人控制",
-      "summary": "该动态与人形机器人控制相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
+      "title": "行业动态 4：仿真到真实迁移",
+      "summary": "该动态与仿真到真实迁移相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
       "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+      "source_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
       "card_type": "行业动态卡",
-      "importance_score": 81,
+      "importance_score": 80,
       "tags": [
         "具身智能",
-        "人形机器人",
-        "机器人"
+        "Sim2Real"
       ]
     },
     {
-      "title": "行业动态 5：具身智能评测与数据集",
-      "summary": "该动态与具身智能评测与数据集相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
+      "title": "行业动态 5：仿真到真实迁移",
+      "summary": "该动态与仿真到真实迁移相关，建议配置 OpenAI API Key 后生成更准确的中文摘要。",
       "impact": "可作为跟踪产业落地、公司研发投入和招聘需求变化的线索。",
-      "source_url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+      "source_url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
       "card_type": "行业动态卡",
-      "importance_score": 74,
+      "importance_score": 77,
       "tags": [
-        "具身智能"
+        "具身智能",
+        "Sim2Real"
       ]
     }
   ],
@@ -354,35 +354,35 @@ const latestArticle = {
   "sources": [
     {
       "name": "论文 1：仿真到真实迁移",
-      "url": "http://arxiv.org/abs/2612.25144v1",
+      "url": "http://arxiv.org/abs/2612.27056v1",
       "type": "论文",
       "card_type": "来源链接卡",
       "importance_score": 81
     },
     {
-      "name": "论文 2：仿真到真实迁移",
-      "url": "http://arxiv.org/abs/2612.25122v1",
-      "type": "论文",
-      "card_type": "来源链接卡",
-      "importance_score": 78
-    },
-    {
-      "name": "论文 3：仿真到真实迁移",
-      "url": "http://arxiv.org/abs/2612.25045v1",
+      "name": "论文 2：具身智能评测与数据集",
+      "url": "http://arxiv.org/abs/2612.27022v1",
       "type": "论文",
       "card_type": "来源链接卡",
       "importance_score": 75
     },
     {
+      "name": "论文 3：扩散策略机器人控制",
+      "url": "http://arxiv.org/abs/2612.26898v1",
+      "type": "论文",
+      "card_type": "来源链接卡",
+      "importance_score": 72
+    },
+    {
       "name": "论文 4：视觉-语言-动作模型",
-      "url": "http://arxiv.org/abs/2612.24998v1",
+      "url": "http://arxiv.org/abs/2612.26856v1",
       "type": "论文",
       "card_type": "来源链接卡",
       "importance_score": 69
     },
     {
-      "name": "论文 5：视觉-语言-动作模型",
-      "url": "http://arxiv.org/abs/2612.24999v1",
+      "name": "论文 5：机器人操作与抓取",
+      "url": "http://arxiv.org/abs/2612.26796v1",
       "type": "论文",
       "card_type": "来源链接卡",
       "importance_score": 66
@@ -424,35 +424,35 @@ const latestArticle = {
     },
     {
       "name": "行业动态 1：人形机器人控制",
-      "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-      "type": "行业动态",
-      "card_type": "来源链接卡",
-      "importance_score": 60
-    },
-    {
-      "name": "行业动态 2：视觉-语言-动作模型",
-      "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-      "type": "行业动态",
-      "card_type": "来源链接卡",
-      "importance_score": 60
-    },
-    {
-      "name": "行业动态 3：人形机器人控制",
       "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
       "type": "行业动态",
       "card_type": "来源链接卡",
       "importance_score": 60
     },
     {
-      "name": "行业动态 4：人形机器人控制",
-      "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+      "name": "行业动态 2：仿真到真实迁移",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "type": "行业动态",
       "card_type": "来源链接卡",
       "importance_score": 60
     },
     {
-      "name": "行业动态 5：具身智能评测与数据集",
-      "url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+      "name": "行业动态 3：机器人基础模型",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "type": "行业动态",
+      "card_type": "来源链接卡",
+      "importance_score": 60
+    },
+    {
+      "name": "行业动态 4：仿真到真实迁移",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "type": "行业动态",
+      "card_type": "来源链接卡",
+      "importance_score": 60
+    },
+    {
+      "name": "行业动态 5：仿真到真实迁移",
+      "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
       "type": "行业动态",
       "card_type": "来源链接卡",
       "importance_score": 60
