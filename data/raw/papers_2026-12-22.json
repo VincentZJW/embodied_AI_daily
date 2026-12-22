@@ -1,0 +1,112 @@
+[
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.31897v1",
+    "title": "Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities",
+    "abstract": "Brain-robot interfaces (BRIs) for persons with severe motor impairments have historically been constrained by the mismatch between the high-dimensional control requirements of robotic systems and the low-bandwidth signals obtainable from non-invasive electroencephalography (EEG). This paper introduces Synthaesthetic BCI, a framework unifying lightweight neural sensing, shared autonomy robotics, generative AI, and robotic artistic execution into a single expressive human-machine system. Building upon a multi-year embodied AI and robotic art research program, the proposed framework extends earlier multimodal painting systems toward accessible neural and physiological interaction. Rather than claiming completed high-bandwidth neural intent decoding, the current implementation adopts a practical Muse 2-based architecture using four EEG channels, jaw clench, eye blink, and inertial movement signals to modulate robotic painting through shared autonomy. The system is positioned as a human-centred bridge between gesture-driven robotic co-creation and future non-invasive neural co-creation architectures.",
+    "authors": [
+      "Justin Baird",
+      "Jackie Tan",
+      "Richard Savery"
+    ],
+    "published": "2026-12-19T03:33:51+00:00",
+    "updated": "2026-12-19T03:33:51+00:00",
+    "url": "http://arxiv.org/abs/2612.31897v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.31897v1",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.31889v1",
+    "title": "Embodied Drone Tracking in the Wild: Benchmark and Baseline",
+    "abstract": "Embodied drone tracking requires a drone agent to follow a moving target while actively controlling its viewpoint and avoiding obstacles. Drones offer broad views and flexible altitude adjustment, yet target motion and interrupted visibility make this perception-control coupling challenging. Existing benchmarks provide limited coverage of substantial target elevation changes and complex occlusions. We introduce the Embodied Drone Tracking Benchmark (EDT-Bench), built on UnrealZoo to address this gap. It supports language, point, bounding box, mask, and template initialization across diverse environments. Across 96 scenes, EDT-Bench contains 4,496 expert--perturbed pairs and 1,024 test reference flights, totaling 10,016 trajectories and 2,078,438 frames. We further propose EDT, a baseline built on frozen SAM2 representations. Its action head uses spatial features and compressed memory to predict waypoints, supervised by relative pose and velocity. A unified closed-loop protocol tests robustness at varying difficulty, including long occlusions, and generalization across scenes and target categories. In the matched box-prompt comparison, EDT outperforms the baselines on all four metrics, reaching 67.68% success. Together, EDT-Bench and EDT offer training and evaluation resources alongside a reference baseline for multi-prompt embodied drone tracking under diverse targets and complex scenarios.",
+    "authors": [
+      "Jingyu Zhang",
+      "Dongdong Li",
+      "Yangliu Kuai",
+      "Yan Fan",
+      "Pengfei Zhu"
+    ],
+    "published": "2026-12-19T03:30:17+00:00",
+    "updated": "2026-12-19T03:30:17+00:00",
+    "url": "http://arxiv.org/abs/2612.31889v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.31889v1",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.31854v1",
+    "title": "MXI-RoboICL: Geometry-Aware Embodied In-Context Learning",
+    "abstract": "Learning manipulation from a single visual demonstration requires relating the demonstrated actions to the robot and camera configuration in a new scene. Changes in viewpoint and gripper pose make this correspondence difficult to infer from RGB images alone. We present MXI-RoboICL, an embodied in-context learning framework with a frozen vision-language model. Within a 24-transition budget, it allocates 18 slots to sampled demonstration transitions and up to six slots to interactions from the current episode. The policy pairs each wrist image with its capture-time camera pose and robot state, and overlays the grasp center and inner finger-pad edges on wrist views. It also receives the 3D grasp center, the projected pixel coordinates, and the pad separation. Across 34 core RoboDojo tasks, the core static specification has a median length of 7,018 characters, 64.7--84.5% shorter than the four baseline medians. With GPT-6 Astra, MXI-RoboICL scores 75.93 on these 34 one-shot tasks (597 scored layouts), the highest four-category mean among the eight systems compared. Including eight zero-shot Open tasks, the five-category mean is 75.37 across 42 tasks.",
+    "authors": [
+      "Yicheng Sun",
+      "Fangcheng Liu",
+      "Dejie Yang",
+      "Yihan Xu",
+      "Youyin Wang",
+      "Xibo Ding",
+      "Libo Long",
+      "Changxin He",
+      "Hongyi Yang",
+      "Rui Hu",
+      "Chenhao Wang",
+      "Yeqing Shen",
+      "Anda Cheng",
+      "Yehui Tang",
+      "Lin Ma",
+      "Chao Yang"
+    ],
+    "published": "2026-12-19T02:39:38+00:00",
+    "updated": "2026-12-19T02:39:38+00:00",
+    "url": "http://arxiv.org/abs/2612.31854v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.31854v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.31800v1",
+    "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
+    "abstract": "A robotic agent that continually learns new tasks from pixel-based inputs must maintain the plasticity of deep neural networks that process high-dimensional observations. We show that existing methods based on regularizing neural network parameters to mitigate loss of plasticity remain insufficient in continual visual-control settings. We show that changing the optimizer from AdamW to Skewon (Solonko et al., 2026) mitigates the loss of plasticity. The Skewon optimizer constrains the parameter matrices of the deep neural network to the Stiefel manifold, meaning their columns are orthonormal. Prior work in continual reinforcement learning encourages this property through regularization, whereas Skewon enforces it as a hard constraint. We demonstrate continual learning from images for up to 100 million frames on locomotion tasks using the proximal policy optimization algorithm and Skewon. We further demonstrate its efficacy in simulated manipulation tasks. We introduce a new optimizer, Gram-Skewon, which preserves pretrained weight Gram matrices. We apply Gram-Skewon to continual behavior cloning for real-world manipulation tasks using the SO-101 robotic arm and demonstrate that it outperforms AdamW. Gram-Skewon achieves a 62% success rate versus 37% for AdamW in the real-world task chain.",
+    "authors": [
+      "Saket Tiwari",
+      "Yao Qin"
+    ],
+    "published": "2026-12-19T00:49:32+00:00",
+    "updated": "2026-12-19T00:49:32+00:00",
+    "url": "http://arxiv.org/abs/2612.31800v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.31800v1",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.31783v1",
+    "title": "When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies",
+    "abstract": "When a standing humanoid moves one arm along a prescribed path, the reaction tilts and turns its torso. We ask when the other arm, used as a counter arm, reduces this sway on a full-size humanoid with a fixed learned locomotion policy. Reducing the robot to a double inverted pendulum with a hip, we show that the counter arm's weight holds at most 15 N m against the 57-115 N m the soles allow, and that its momentum only redistributes the disturbance in time. For a policy that partly anticipates the arm motion and also responds to the counter arm, we derive sufficient conditions for the counter arm to reduce or increase sway, expressed in terms of two sway amplitudes. We tested a controller that drives the counter arm from the planned arm velocity and measured feedback on a Unitree H1-2 with two learned locomotion policies, FAME and ALMI, on 20 prescribed trajectories in 160 runs. During the prescribed motion, the counter arm reduced sway in 54 of 80 paired comparisons and on 12 of 20 trajectories (median change across trajectories $-0.078^\\circ$, exploratory $p = 0.114$). The benefit depended on both the trajectory and the policy. In 44 of the 54 comparisons with lower sway, peak torso angular rate increased during manipulation. These results highlight the need to consider both sway and rotation rate when deciding whether to engage the counter arm.",
+    "authors": [
+      "Yutong Zhang",
+      "Alessandro Roncone",
+      "Nikolaus Correll"
+    ],
+    "published": "2026-12-19T00:20:59+00:00",
+    "updated": "2026-12-19T00:20:59+00:00",
+    "url": "http://arxiv.org/abs/2612.31783v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.31783v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  }
+]
