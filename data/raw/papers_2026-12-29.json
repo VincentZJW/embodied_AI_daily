@@ -1,0 +1,219 @@
+[
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42983v1",
+    "title": "Do Embodied In-Context Learners Infer Physics from Demonstrations?",
+    "abstract": "A robot policy that learns in context can use a demonstration in three ways: it can copy the action, infer the physics of the scene from the goal that the action was chosen for, or infer it from the outcome that followed. Because a successful demonstration reaches its goal, all three uses prescribe the same action when the query has the demonstrated goal. We tell them apart with interventions that change the goal or the outcome of a demonstration while keeping it physically valid. We apply them to small transformers in a task with a closed-form solution, to vision-language models with up to eight billion parameters that we fine-tune on manipulation tasks with hidden physics, and to language models that act as policies without any training on robot data. The demonstrations seen in training decide which use a policy learns. Successful demonstrations of the goal at hand teach copying, whereas successful demonstrations of other goals teach a policy to divide its reliance between goals and outcomes, in proportions that a minimum-norm analysis predicts from how strongly each enters the input. The division does not show in the success at new goals, but policies that rely on goals are misled by imperfect demonstrations and hardly learn from their own failed attempts. A small share of imperfect executions in the training contexts shifts the reliance to outcomes, which lets the policies correct themselves after a single failure on the mechanisms seen in training. Language models differ in their use when they answer at once, and all but the two smallest rely on outcomes after reasoning.",
+    "authors": [
+      "Kaizhen Tan",
+      "Xin Xu",
+      "Siru Tao",
+      "Hanzhe Hong",
+      "Yang Feng",
+      "Heqing Du"
+    ],
+    "published": "2026-12-26T18:54:06+00:00",
+    "updated": "2026-12-26T18:54:06+00:00",
+    "url": "http://arxiv.org/abs/2612.42983v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42983v1",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42946v1",
+    "title": "CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object",
+    "abstract": "Vision-language-action (VLA) models can perform many manipulation tasks from text prompts, but they need large demonstration datasets and fine-tuning for each robot and setting. They are often brittle when the robot, camera placement or scene changes. We present CRANE, a training-free alternative, in which an off-the-shelf vision-language model (VLM) controls a low-cost robot arm through an agent harness. The harness hides joint-level control behind a small set of high-level functions. The VLM plans the task, guides the gripper by visual feedback, and checks progress. Deterministic code handles inverse kinematics, safe motion, and replay of demonstrated object interactions. CRANE needs only a single wrist-mounted camera, with no external cameras, depth sensor, or camera calibration. It needs only one demonstration per object, and it takes all of its safety limits from a short hand-guided recording of the robot's workspace. Because nothing is learned for a specific scene, the system can be moved to a new location or transferred to another robot without retraining. We evaluate CRANE on tasks from the VLA-REPLICA benchmark on the SO-101 arm, following its protocol, and compare against published results for fine-tuned VLAs. Over the benchmark's ten tasks, CRANE succeeds in 120 of 150 trials (0.80), compared with 0.53 for the best fine-tuned VLA, and it scores highest on nine of the ten. The same code, prompts and model run on a second SO-101 arm with a different wrist camera, and succeed there in 27 of 35 trials on seven shared tasks, against 82 of 105 on the first arm. Moved to a kitchen counter without repeating any of its setup, the second arm succeeds in 41 of 50 trials (0.82), against 65 of 80 (0.81) at its first site. Our code and setup instructions are available at https://github.com/sunnyraj10411/CRANE",
+    "authors": [
+      "Sunny Raj",
+      "Sumit Kumar Jha"
+    ],
+    "published": "2026-12-26T17:27:25+00:00",
+    "updated": "2026-12-26T17:27:25+00:00",
+    "url": "http://arxiv.org/abs/2612.42946v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42946v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42928v1",
+    "title": "TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction",
+    "abstract": "Generating 3D tabletop scenes from images or text supports robot learning, but visual and geometric plausibility alone do not establish simulation validity or interaction usability. Existing methods largely operate on static meshes, with limited support for functional structures. Evaluation also emphasizes static geometry and visual judgments, offering limited evidence of dynamic validity and task executability. To address these limitations, we present TACER, which connects asset construction, scene assembly, and verification-guided refinement through hierarchical executable programs. Asset-level programs construct geometry and physical representations, including articulation; scene-level programs organize placements and spatial relations. Geometric checks and simulation tests guide asset or layout revisions, which are re-executed and verified before acceptance. To independently assess scene capabilities, we introduce TabletopAudit, a 500-case benchmark covering input fidelity, 3D scene quality, simulation validity, and robot task execution. TACER leads input fidelity on both input tracks. On Embodied-100, it achieves 71.67% rigid-manipulation and 60.00% articulated task success, compared with 20.00% for TabletopGen and 5.00% for TabletopGen + Articraft, respectively. To demonstrate scalability, we construct TACER-11K: 11,399 scenes across nine environments with physical representations, interactive assets, and verification records. A downstream study demonstrates their utility for demonstration collection and task-specific policy learning; on a real Franka FR3, adding TACER simulation data raises π0.5 success on two tasks from 6/10 and 4/10 to 10/10 and 9/10. Together, these results support TACER's effectiveness and establish TabletopAudit as a basis for assessing simulation readiness and interaction usability.",
+    "authors": [
+      "Ruijie Xu",
+      "Huiwen Luo",
+      "Zhanghan Xu",
+      "Bangwei Liu",
+      "Hang Zhang",
+      "Xiongbin Wu",
+      "Xinnan Zhu",
+      "Yuzhou Ji",
+      "Tianfang Sun",
+      "Daoguo Dong",
+      "Xin Tan"
+    ],
+    "published": "2026-12-26T16:53:18+00:00",
+    "updated": "2026-12-26T16:53:18+00:00",
+    "url": "http://arxiv.org/abs/2612.42928v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42928v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42892v1",
+    "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+    "abstract": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint representation of videos, 3D hand motion, and 2D trajectories of manipulated objects within a pretrained video diffusion transformer. These complementary modalities describe the visual context, hand articulation, and visible effects of an interaction. To learn their correspondences, we introduce a dedicated cross-modal attention head that associates hand and object tokens with their corresponding video regions. We further introduce conditional RoPE biasing, and augment action tokens with positional encodings of corresponding video patches. Together, these mechanisms encourage cross-modal alignment during joint and conditional generation. Experiments show that HOIDirector reliably generates all three modalities, outperforms evaluated baselines in both conditional and joint generation, and achieves the best alignment between videos and 3D hand motion. Code and models will be open-sourced.",
+    "authors": [
+      "David Romero",
+      "Alexander Pondaven",
+      "Viacheslav Iablochnikov",
+      "Fabio Pizzati",
+      "Ivan Laptev"
+    ],
+    "published": "2026-12-26T15:48:21+00:00",
+    "updated": "2026-12-26T15:48:21+00:00",
+    "url": "http://arxiv.org/abs/2612.42892v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42892v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42851v1",
+    "title": "Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies",
+    "abstract": "Vision-based tactile sensors provide rich contact information, yet imitation-learned visuotactile policies may underutilize it in vision-dominant assembly tasks. We investigate whether reinforcement learning (RL) refinement improves tactile feedback utilization and how tactile representations - raw tactile images (TacRGB) and contact force fields (TacFF) from a single GelSight-type sensor - affect manipulation performance. We refine pretrained diffusion policies across seven contact-rich tasks using online Diffusion Policy Policy Optimization (DPPO) and, independently, offline Implicit Diffusion Q-Learning (IDQL), under four sensing configurations. Online refinement improves all configurations, with mean final success over seven tasks of 70% with vision alone, 91% with TacRGB, and 82% with TacFF, and 97% with both (on four tasks). Representation effectiveness is task-dependent: force fields benefit force-regulated insertion and screwing, while tactile images better support surface-property perception and in-hand geometric reasoning. However, RL cannot compensate for missing sensory information, as vision-only ball sorting remains below 50%. Offline IDQL improves mean insertion success from 39% to 69-71% with touch. Real-world experiments using a GelSight Mini further demonstrate this benefit, increasing mean success across three tasks from 42% with vision alone to 94% with fused touch. These findings provide empirical guidelines for tactile representation and sensing design in learning-enabled robotic manipulation.",
+    "authors": [
+      "Temitope Ibrahim Amosa",
+      "Md Rakibul Islam Prince",
+      "Quan Khanh Luu",
+      "Yu She"
+    ],
+    "published": "2026-12-26T14:50:08+00:00",
+    "updated": "2026-12-26T14:50:08+00:00",
+    "url": "http://arxiv.org/abs/2612.42851v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42851v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42822v1",
+    "title": "FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions",
+    "abstract": "Frozen vision encoders are commonly evaluated through downstream probes. In robotic manipulation, however, visual representations are typically evaluated within complete visuomotor policies, making it difficult to separate representation quality from downstream control. We propose FakeVLA, a framework for probing frozen visual representations through manipulation-specific tests connecting feature geometry to action selection. FakeVLA uses nearest-neighbor (NN) retrieval to select actions from demonstrations. We introduce Drift, the distance between the end-effector positions of demonstrations selected by visual and state-based retrieval. Lightweight action predictors test whether useful information remains decodable beyond local NN geometry. We evaluate generic, vision-language, and VLA-derived representations under controlled state and visual shifts and compare them with full-VLA policies with frozen vision modules. With fixed object locations, lower Drift is strongly associated with higher manipulation success, and texture changes cause the largest performance drop. Nonlinear predictors perform well under familiar observations but degrade more sharply under visual shifts than NN retrieval, showing that action decodability and local geometry capture distinct properties. Probe performance is positively associated with full-VLA performance across models and conditions but does not reproduce full-VLA rankings. Frozen visual features support action retrieval across multiple object layouts, but most encoders struggle with new combinations of familiar object and target positions. Cross-domain retrieval remains substantially weaker than within-domain retrieval, although VLA pretraining and real-domain adaptation improve Sim to Real transfer. Code: https://github.com/romerhomerobotics/FakeVLA",
+    "authors": [
+      "Yaman Yeşilnur",
+      "Ahmet Eren Çolak",
+      "Aytaç Sekmen",
+      "Muhammet Ali Şentürk",
+      "Deniz Aynur",
+      "Murat Kantaş",
+      "Erol Sahin",
+      "Sinan Kalkan",
+      "Ramazan Gökberk Cinbiş"
+    ],
+    "published": "2026-12-26T14:04:46+00:00",
+    "updated": "2026-12-26T14:04:46+00:00",
+    "url": "http://arxiv.org/abs/2612.42822v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42822v1",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42774v1",
+    "title": "POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation",
+    "abstract": "Climbing stairs to retrieve an object requires a humanoid to coordinate foot placement with a precise reach. Such demonstrations are difficult to collect through whole-body teleoperation, particularly when the terrain or object placement changes. We present POINSOT, a Five-POINt Simulation-Only Training framework for fine-tuning humanoid vision-language-action (VLA) models entirely in simulation. A five-point target specifies the position and heading of the pelvis, the pose of each palm, and the position of each ankle. We use this representation both to generate demonstrations and to command the robot. We train a whole-body tracker on flat ground and stairs using a terrain-conditioned world model and a multiscale tracking reward. The tracker achieves centimeter-level hand accuracy on flat ground and traverses stairs without direct terrain observations. To generate demonstrations, we freeze the tracker and execute each programmatically generated motion at multiple object placements. A closed-form feedback law adjusts the palm targets during execution. We pair rendered onboard views of successful rollouts with the corrected targets to fine-tune $π_{0.5}$. In a controlled comparison on simulated stair trajectories, a VLA predicting five-point targets succeeds in 98.9% of episodes, compared with 40.9% for a VLA predicting tracker latents. The five-point interface lets the tracker update position errors between VLA predictions. On a Unitree G1, a single VLA fine-tuned in simulation climbs stairs and grasps an object at the top, picks up objects from the floor, and presses a button to open a door. We will release the code.",
+    "authors": [
+      "Hongming Chen",
+      "Yudong Fan",
+      "Qize Yu",
+      "Xinhang Liu",
+      "Hongxi Wang",
+      "Ziliang Li",
+      "Teli Ma",
+      "Jiangpeng Hu",
+      "Zewei Zhang",
+      "Peize Liu",
+      "Zhuoran Li",
+      "Zehui Zhao",
+      "Liang Pan",
+      "Heming Wang",
+      "Yuntao Ma",
+      "Qiming Zhang",
+      "Ping Luo",
+      "Tingxiang Fan"
+    ],
+    "published": "2026-12-26T12:31:25+00:00",
+    "updated": "2026-12-26T12:31:25+00:00",
+    "url": "http://arxiv.org/abs/2612.42774v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42774v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42510v1",
+    "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+    "abstract": "Agentic navigation offers a clear path toward general embodied navigation. Prior systems, however, still rely either on end-to-end vision-language-action (VLA) models trained on millions of samples or on closed frontier models hosted in the cloud that prevent onboard deployment. We introduce Narua-0, the first agentic-native navigation model built inside an embodied harness. Inside this harness, Narua-0 plans, observes, and recovers from errors without remote models or dense action prediction, while remaining compact enough for onboard deployment. To collect closed-loop supervision over long routes, we propose Autonomous Rollout with Ground-Truth-Guided Recovery (ARGR), which turns failed rollouts into clean trajectories containing realistic errors and recovery steps. After post-training inside the harness, Narua-0 reaches 71.5% success on R2R-CE and 73.3% on RxR-CE from only 4.3k simulation episodes and 18 H100 GPU-hours, lifting the base model from 9.3% and 10.4%. It outperforms zero-shot closed VLM systems and matches or exceeds large VLAs using $20\\times$ to $200\\times$ less training compute. Trained only in simulation, the frozen model transfers zero-shot to real-world deployment and long-horizon reconstructed scenes. Compact agentic-native models can therefore generalize across scenes and embodiments with far less data.",
+    "authors": [
+      "Xiao Liu",
+      "Yifan Du",
+      "Minghui Jia",
+      "Jianghao Leng",
+      "Xiongji Yang",
+      "Jinming Li",
+      "Qiwei Xu",
+      "Senhong Huang",
+      "Guangxu Zhu"
+    ],
+    "published": "2026-12-26T03:39:37+00:00",
+    "updated": "2026-12-26T03:39:37+00:00",
+    "url": "http://arxiv.org/abs/2612.42510v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42510v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.42494v1",
+    "title": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
+    "abstract": "Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wireless links; conventional magnitude-based compression ignores loss curvature and erroneously discards action-critical parameters, causing embodied task failures; and time-varying fading channels render static compression budgets either wasteful or deadline-violating. To address this, we propose CAFE (Curvature-Aware Federated Edge Fine-Tuning), a sparse uplink framework built on two complementary mechanisms. On the compression side, a Fisher-information-based selection rule scores each LoRA (Low-Rank Adaptation) update by curvature-weighted information density, preventing the convergence collapse caused by magnitude-based compression in embodied multi-agent federated learning. On the transmission side, a 3GPP-compliant channel-adaptive protocol dynamically translates instantaneous uplink capacity into a per-round compression budget $K(t)$ under hard latency constraints. Evaluations on a 40-client federated network running OpenVLA across three representative wireless regimes show that CAFE reduces communication overhead while improving accuracy by 8.9 percentage points over the full-communication baseline, achieving over 91% of the centralized performance ceiling and validating the joint effectiveness of curvature-aware selection and channel-adaptive budget allocation across diverse channel conditions.",
+    "authors": [
+      "Lin Li",
+      "Lixin Li",
+      "Wensheng Lin",
+      "Yufeng Zheng",
+      "Zhu Han"
+    ],
+    "published": "2026-12-26T03:00:07+00:00",
+    "updated": "2026-12-26T03:00:07+00:00",
+    "url": "http://arxiv.org/abs/2612.42494v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42494v1",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI"
+  }
+]
