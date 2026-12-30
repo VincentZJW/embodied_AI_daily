@@ -1,0 +1,472 @@
+[
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45925v1",
+    "title": "Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation",
+    "abstract": "Robots often need to distinguish materials when objects share similar shapes and colors. In existing vision-language-action (VLA) evaluations, material identity may be correlated with object position and other appearance cues, making it difficult to tell whether a successful choice reflects material discrimination or reliance on correlated cues. We present a simulated RGB manipulation dataset that matches object shape and color while independently varying the requested material and object positions across paired scenes. Comparing choices across each group assesses whether a policy can consistently distinguish the target material after the positions are exchanged. The dataset spans 37 task collections and 7,400 demonstration entries, including a shared training view. Tasks progress from selecting an object or destination to repeated sorting and placement, and then to reasoning under coupled constraints. This structure supports the study of material discrimination across single decisions and longer interactions, and provides a basis for future closed-loop evaluation and exploration of richer sensory observations.",
+    "authors": [
+      "Jiahao Zhao",
+      "Chaofan Yang",
+      "Mingjun Yang",
+      "Bo Zhang"
+    ],
+    "published": "2026-12-29T04:39:50+00:00",
+    "updated": "2026-12-29T04:39:50+00:00",
+    "url": "http://arxiv.org/abs/2612.45925v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45925v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45889v1",
+    "title": "RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents",
+    "abstract": "Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully mine details in complex and dynamic environments remains insufficiently studied. This question is crucial to determine whether model judgments are grounded in decision-relevant aspects of the scene. To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal models appropriately respond to decision-relevant counterfactual changes across diverse embodied scenarios by examining their ability to perceive and reason about subtle scene variations through diverse counterfactual element substitutions. To systematically characterize counterfactual factors, we design a taxonomy comprising 20 types of counterfactual intervention categories encompassing visual changes that may affect SPI judgments. We also develop a high-quality counterfactual image generation pipeline, where each counterfactual image undergoes rigorous reality validation. RobotEQ 4.0 comprises 4K+ images, 63K+ annotations, and 14K+ action labels, spanning 1.7K+ embodied scenarios. Finally, we evaluate the 4.0 dataset across multiple dimensions on 20 models. Experiments demonstrate that current embodied agents still struggle with SPI. Our code is included in the supplementary material and will be publicly released.",
+    "authors": [
+      "Xuehao Wang",
+      "Kuofei Fang",
+      "Xinyi Che",
+      "Shufan Zhang",
+      "Chengji Li",
+      "Junqing Wu",
+      "Ziang Song",
+      "Mengze Yang",
+      "ZhongShuHan Sun",
+      "Hanjun Ying",
+      "Zheng Lian"
+    ],
+    "published": "2026-12-29T04:08:41+00:00",
+    "updated": "2026-12-29T04:08:41+00:00",
+    "url": "http://arxiv.org/abs/2612.45889v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45889v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45878v1",
+    "title": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
+    "abstract": "Embodied agents in changing environments need to learn motor skills from scratch, reuse earlier skills when conditions return, and redesign broken gaits without losing prior ones. Existing robot-use agents (RUAs) often rely on pre-built actions or edit one script in place, overwriting earlier skills and struggling with structural faults. Inspired by cognitive schemas, we introduce SchemaRUA, a two-timescale RUA framework that builds a library of local joint-control programs with a frozen foundation model and no between-stage resets. Local programs drive joints at hundreds of steps per second during each trial. Between trials, SchemaRUA tests saved programs on short calibration walks at zero new model calls, and rewrites and archives a new gait from fault-label-free motion reports only when stored skills fail. Across simulated quadruped, biped, and hexapod tasks from an empty library, SchemaRUA passes 951/960 five-phase quadruped trials and recovers 745/768 returning trials on replayed 20-phase histories (vs. 435/768 keeping the current program). Under a 10 ms delayed unpowered leg, rewriting outperforms fixed-template tuning (93.0% vs. 23.4%, exact pose), and iterative feedback reaches 92.2% with estimated pose and external scoring (+28.1 pp over independent drafts).",
+    "authors": [
+      "Dongze He",
+      "Qianqian Xu",
+      "Zitai Wang",
+      "Cong Hua",
+      "Qingming Huang"
+    ],
+    "published": "2026-12-29T03:53:30+00:00",
+    "updated": "2026-12-29T03:53:30+00:00",
+    "url": "http://arxiv.org/abs/2612.45878v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45878v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45862v1",
+    "title": "Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies",
+    "abstract": "Vision-language-action (VLA) policies may mistakenly reach for a familiar object even when instructed to manipulate a different one. This can happen when learned visual shortcuts link familiar scenes to demonstrated actions. Existing counterfactual action guidance (CAG) makes actions more responsive to language, but sustained guidance increases computational cost and may disrupt grasping or placement. Where should guidance act, and when should it stop? We find that brief edits to intermediate visual representations can redirect incorrect reaches, while velocity guidance can help complete manipulation. We propose a training-free router that estimates language sensitivity from initial denoising velocities with and without the instruction. Small differences trigger brief joint visual and velocity guidance. Larger differences trigger velocity guidance alone until the robot detects a lift through proprioception. The native policy then resumes control. On LIBERO-CF, we improve faithful success by 11.6 and 10.0 percentage points over full-horizon action- and velocity-space CAG, respectively, with 23.4% and 29.0% fewer vision-language model calls. We also test our method on a WidowX-250S.",
+    "authors": [
+      "Tong Wang",
+      "Qiang Wang",
+      "Fangyi Jiang",
+      "Donghai Shi"
+    ],
+    "published": "2026-12-29T03:35:15+00:00",
+    "updated": "2026-12-29T03:35:15+00:00",
+    "url": "http://arxiv.org/abs/2612.45862v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45862v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45861v1",
+    "title": "A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation",
+    "abstract": "Dexterous navigation in narrow and tortuous anatomical pathways requires both active steering and the perception of mechanical interactions with surrounding tissues. However, integrating these capabilities within slender robotic catheters remains challenging due to the limited space available for additional sensing and actuation components. Here, we present a hydraulic robotic catheter that integrates active distal steering and embodied contact sensing within a single hydraulic circuit. The catheter incorporates a dual-material bending actuator with an asymmetric stiffness distribution and a centrally located hydraulic chamber. Fluid injection generates directional bending, whereas contact-induced deformation during subsequent advancement produces measurable pressure changes after the steering input is released. This bidirectional fluid-structure coupling enables contact sensing without dedicated distal sensors. The fabricated 3-mm-diameter actuator achieved a maximum mean bending angle of 176.6°. Navigation experiments in a bronchial phantom demonstrated active branch selection and contact monitoring, with a pressure increase of 0.28 kPa observed during local actuator buckling. These results highlight the potential of embodied contact sensing for compact robotic catheters in endoluminal navigation.",
+    "authors": [
+      "Tinghua Zhang",
+      "Zihan Jia",
+      "Zhiying Li",
+      "Zewen Niu",
+      "Ruiyang Zhang",
+      "Bingyan Fang",
+      "Yifeng Li",
+      "Jarinyagon Chantawannakul",
+      "Wu Yuan"
+    ],
+    "published": "2026-12-29T03:33:27+00:00",
+    "updated": "2026-12-29T03:33:27+00:00",
+    "url": "http://arxiv.org/abs/2612.45861v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45861v1",
+    "categories": [
+      "cs.RO",
+      "eess.SY"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45857v1",
+    "title": "ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay",
+    "abstract": "Pretrained video models offer a promising approach to modeling robot-environment interactions in embodied intelligence by synthesizing future scenes from robot actions. However, video models can generate visually plausible sequences with physically inconsistent robot-object interactions, while reconstruction-based simulation remains sensitive to errors in scene geometry and physical properties. We introduce ActRehearse, a framework that explicitly computes robot-object interactions during condition construction for video generation. It reconstructs a manipulation scene from an initial image and metric scene cues without predefined object assets, combining observation-based geometric fitting, functional-orientation constraints, and stable initialization to preserve image alignment and support stability. We then simulate the given robot motion in this scene, applying bounded auxiliary forces and torques to manipulated objects to mitigate interaction errors caused by modeling inaccuracies. We render the robot motion and resulting object responses together into a condition video for a frozen pretrained video generator, separating interaction computation from appearance synthesis. We evaluate ActRehearse across 600 episodes from RoboTwin, RoboDojo, and DROID with two video generators. With MiniMax H3, ActRehearse exceeds the strongest evaluated baseline by 6.23 points in mean WorldArena Overall score.",
+    "authors": [
+      "Yilu Sun",
+      "Weicheng Fang",
+      "Chengbing Ying",
+      "Zaiyang Song",
+      "Nanfei Ye",
+      "Lingyi Du",
+      "Yu Liu",
+      "Xunzhao Yin",
+      "Yu Li"
+    ],
+    "published": "2026-12-29T03:27:51+00:00",
+    "updated": "2026-12-29T03:27:51+00:00",
+    "url": "http://arxiv.org/abs/2612.45857v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45857v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45830v1",
+    "title": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+    "abstract": "A robot following a single instruction may need to track different spatial relations as it grasps, transports, and places an object. We present LongcheerVLA-1, a vision-language-action model that combines layerwise cross-tower conditioning with gaze supervision guided by task prompts. Each of the vision-language backbone's eight full-attention layers supplies keys and values from the observation prefix to a corresponding block in a flow-matching action expert. We train a gaze teacher on robot demonstrations with region annotations for selected frames. Given the same frame, a grasp prompt directs the teacher to the gripper tips and the object, whereas a placement prompt also brings the destination into focus. The teacher generates heatmaps offline to supervise the backbone's text-to-visual attention during training. The policy requires no gaze teacher at inference time. We pretrain on 13,284 hours of human and robot demonstrations and fine-tune the model separately on two simulation benchmarks. LongcheerVLA-1 achieves mean success rates of 98.30% on LIBERO and 68.2% on RoboCasa Panda, exceeding the published results for $π_{0.5}$ by 1.45 and 6.1 percentage points, respectively. The largest gain across the four LIBERO suites occurs on LIBERO-10, where our policy achieves 95.8% success on long-horizon tasks compared with 92.4% for $π_{0.5}$. Pretrained model weights are available at https://huggingface.co/alexanta/longcheervla-1-base.",
+    "authors": [
+      "Guozhong Luo",
+      "Jun Zhang",
+      "Cheng Ge",
+      "Bing Shen",
+      "Lihui Cheng"
+    ],
+    "published": "2026-12-29T03:02:20+00:00",
+    "updated": "2026-12-29T03:02:20+00:00",
+    "url": "http://arxiv.org/abs/2612.45830v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45830v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45721v1",
+    "title": "Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing",
+    "abstract": "A humanoid may complete a dance without performing its intended jump, or finish a turn and lose balance on the next step. We investigate how the choice of contact forces and local changes to a reference motion affect both event fidelity and balance. A centroidal model predictive controller and an inverse-dynamics whole-body controller executed nine individually prepared dances in torque-driven simulation. All nine ended in a stable hold under nominal conditions. With identical forefoot motion objectives, the robot completed the dance only when forces were restricted to the two front endpoints. During planned stance, a margin incorporating future support correctly ranked 56 of 63 matched pairs of disturbance directions by eventual settling, compared with 48 for instantaneous clearance. Both ranked 62 of 70 pairs correctly for local recovery. In one dance, four of seven corrections sufficed for nominal settling, yet removing the other three led to eight additional failures under disturbance. In another, local changes in timing and posture restored a 270\\,ms single-leg jump. With a 2\\,ms torque delay, the robot settled in only two of four dances tested. These findings distinguish event fidelity from balance over the remaining motion.",
+    "authors": [
+      "Zheng Pan",
+      "Peilin Li",
+      "Xinxiang Huang",
+      "Hao Sun",
+      "Yan Ma",
+      "Liang Yu",
+      "Liang He"
+    ],
+    "published": "2026-12-29T00:56:08+00:00",
+    "updated": "2026-12-29T00:56:08+00:00",
+    "url": "http://arxiv.org/abs/2612.45721v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45721v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45578v1",
+    "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+    "abstract": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench",
+    "authors": [
+      "Muxin Zhou",
+      "Lechen Zhang",
+      "Dezhen Song"
+    ],
+    "published": "2026-12-28T21:28:45+00:00",
+    "updated": "2026-12-28T21:28:45+00:00",
+    "url": "http://arxiv.org/abs/2612.45578v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45578v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45543v1",
+    "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+    "abstract": "Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy. We ask whether off-policy model-free RL (MFRL), trained directly inside rigid-body physics, can reach the same single-GPU regime. We present FlashMimic, an algorithm-system co-design that pairs a batch-independent residual policy and per-channel distributional value decomposition with single-process dual-stream CUDA graphs and host-pinned zero-copy motion storage. Trained for 1.5 h on one H200 GPU, FlashMimic completes 99.97% of a 129k-clip library fall-free with sub-centimeter local error and 58.9% lower mean root drift than the equal-budget PartyMimic world model; it generalizes to 52 held-out actors (94.13% strict), training-excluded LAFAN1 (62.45% strict), and unseen MotionDecode-228 with the lowest root drift among compared methods. World models retain higher survival on supine floor recovery, while in controlled same-engine experiments our MFRL agent tracked more accurately than our own world-model implementation on flat ground, sharp-edge terrain, multi-contact recovery, and unobservable disturbances. The same framework trains unsharded on consumer GPUs, extends to elevation-aware terrain and a second humanoid morphology, and a hardware-randomized variant runs on a physical Unitree G1 without real-world fine-tuning.",
+    "authors": [
+      "Zhanxiang Cao",
+      "Simiao Wang",
+      "Mingrui Yu",
+      "Jiaxi Huang",
+      "Liangyu Qin",
+      "Xiaofan Li",
+      "Tianyue Zhan",
+      "Haoyang Li",
+      "Liyun Yan",
+      "Yang Zhang",
+      "Keqi Zhu",
+      "Yizhi Chen",
+      "Shengcheng Fu",
+      "Chuxuan Huang",
+      "Jiangwei Zhong",
+      "Qiao Sun",
+      "Chen Zhang",
+      "Hanqing Cui",
+      "Yufei Jia",
+      "Yue Gao"
+    ],
+    "published": "2026-12-28T20:40:20+00:00",
+    "updated": "2026-12-28T20:40:20+00:00",
+    "url": "http://arxiv.org/abs/2612.45543v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45543v1",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45486v1",
+    "title": "An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study",
+    "abstract": "Robot deployment in contact-rich real-world tasks remains constrained by a slow, error-prone, and sim-to-real gap-plagued hardware design process. To address this challenge, we introduce Cooperative Robot Discovery and Synthesis (CRDS) as an interactive expert-centered paradigm for robot and engineering embodiment discovery, combining human expertise with AI design assistance and experiment outcome-based feedback for exogenous physical evolutionary optimization. CRDS extends the self-driving laboratory paradigm from automated scientific experimentation to expert-centered engineering embodiment discovery, merging continuous human creative guidance with computational scalability, while tunneling the sim-to-real gap through task-grounded real-world synthesis and fitness feedback, leveraging the concept of Artificial Physical Evolution (APE). As an instantiation of CRDS, we introduce REACTOR, to our knowledge, the first domain-specific self-driving engineering laboratory that realizes exogenous APE as its operational principle to automate physical synthesis, testing, and evolutionary optimization of robot fingertips for deformable object manipulation, within human-guided APE cycles. Within REACTOR, exogenous APE discovers novel fingertips that enable a robot arm to accurately press unknown spring-loaded buttons with 3 mm travel depth. The resulting designs allow for firm one-arm or bimanual pulling of unknown materials, including strings with up to 50 N and six of the seven tested fabrics with up to 52 N, without observed slipping or material damage. Adopting CRDS points to a shift in how robot design and synthesis can be performed at scale. A complementary modeling analysis suggests a design and synthesis acceleration potential of approximately 150x for a CRDS system with 10 AI design assistants operating at 10x human design speed.",
+    "authors": [
+      "Johannes Ringwald",
+      "Sami Haddadin"
+    ],
+    "published": "2026-12-28T19:47:01+00:00",
+    "updated": "2026-12-28T19:47:01+00:00",
+    "url": "http://arxiv.org/abs/2612.45486v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45486v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45377v1",
+    "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+    "abstract": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-language model (VLM) agents rely on external SAM 3 detectors and auxiliary VLAs, or discretize outputs into coarse step tokens. We introduce PodeRUA, a robot-use agent (RUA) built on code at every stage. Its 2B VLM, PodeRUA-2B, runs without external detectors or frontier models. The agent acts in code: Every turn, PodeRUA-2B writes a Python cell that predicts 2D positions in the camera image and 3D offsets as arguments to harness primitives. The harness has 9 primitives in three modules (state manager, 3D vision solver, and motion controller). It deprojects 2D positions to 3D points, switches between global and wrist cameras, and keeps the code history across turns. Code also writes its training data: Code engines, one per task cluster, convert offline simulator rollouts into multi-turn Python cells without frontier-model calls. Code further accelerates inference: A smaller vocabulary, 8-bit quantization, and code-template-based speculative decoding reduce per-turn latency from 1.17 s to 0.22 s on a single GPU without sacrificing success rate. As a result, a successful episode requires less model inference time (0.6 s) than VLAs such as $π_{0.5}$ (4.1 s). Across 82 tasks, PodeRUA-2B reaches 90.2% success on LIBERO and retains 58.7% on the perturbed LIBERO-PRO suites, where the compared end-to-end policies retain at most 50.0%. On bimanual RoboDojo, it reaches 30.1%, ahead of $π_{0.5}$ (6.9%). On a real Franka arm, it succeeds in 84.4% of trials over three tasks.",
+    "authors": [
+      "Chongyu Fan",
+      "Gaowen Liu",
+      "Ramana Rao Kompella",
+      "Sijia Liu"
+    ],
+    "published": "2026-12-28T18:57:20+00:00",
+    "updated": "2026-12-28T18:57:20+00:00",
+    "url": "http://arxiv.org/abs/2612.45377v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45377v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45408v1",
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "abstract": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.",
+    "authors": [
+      "Dianyi Wang",
+      "Leheyi De",
+      "Shu Yao",
+      "Wenhan Wang",
+      "Wenhao Fan",
+      "Xiangzhao Hao",
+      "Xiaotian Yang",
+      "Zhiyue Zhao",
+      "Zhongyao Wang",
+      "Zongbao Zhang",
+      "Bo Peng",
+      "Chaofan Ma",
+      "Gengxiong Zhuang",
+      "Ji Zhao",
+      "Junshu Pan",
+      "Qian Yu",
+      "Xianghao Yu",
+      "Xuehai Bai",
+      "Yan Hu",
+      "Yuanyang Yin",
+      "Yuhan Zhang",
+      "Ziyang Chu",
+      "Zongyang Qiu",
+      "Huipeng Deng",
+      "Bin Fu",
+      "Qiaosheng Zhang",
+      "Kaipeng Zhang",
+      "Tong Wu",
+      "Yu Qiao"
+    ],
+    "published": "2026-12-28T18:56:09+00:00",
+    "updated": "2026-12-28T18:56:09+00:00",
+    "url": "http://arxiv.org/abs/2612.45408v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45408v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45358v1",
+    "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+    "abstract": "Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlier. Short-window differentiable simulation gives accurate gradients but cannot see such drift, so existing methods screen the library with a learned world model. Finding drift needs only full-clip forward rollouts, and correcting it only short-window gradients: the state the policy reaches, not the gradient, should cross the long horizon. The simulator must sweep the library repeatedly and backpropagate through short windows in little memory, on the same dynamics, so algorithm and engine must be co-designed. We present MimicDuo, which co-designs policy optimization with MotrixGrad, a differentiable solver for a fixed rigid-body topology, and trains on two horizons in one physics simulation without a world model. On a single RTX 5090, evaluated in independent MuJoCo-Warp with self-collision forces on all 129,514 BONES-SEED motions, MimicDuo at 85 seconds surpasses the fastest world-model baseline at equal time in return, failures, global error, and self-contact. After about 15 minutes, all three seeds reach zero failures, with 30% lower global error and the highest zero-shot return on an unseen library.",
+    "authors": [
+      "Yufei Jia",
+      "Zhanxiang Cao",
+      "Simiao Wang",
+      "Zifan Wang",
+      "Meng Li",
+      "Heng Zhang",
+      "Hanqing Cui",
+      "Yue Gao",
+      "Mingrui Yu"
+    ],
+    "published": "2026-12-28T18:49:14+00:00",
+    "updated": "2026-12-28T18:49:14+00:00",
+    "url": "http://arxiv.org/abs/2612.45358v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45358v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45317v1",
+    "title": "$η_0$-RL Towards General Embodied Intelligence",
+    "abstract": "Building embodied agents that generalize reliably across tasks, environments, and robots has long centered on specialist policies trained from robot demonstrations. Recent frontier multimodal agents point to a complementary paradigm: treating physical manipulation as a native agentic domain solved through perception, code, and tools, so that embodied capability extends a general model alongside its broad intelligence. We introduce $η_0$-RL, a general Robot-Use Agent (RUA) trained from Qwen3.8-27B purely via simulation reinforcement learning with verifiable rewards (RLVR) and no human demonstrations. We pair a flexible, transparent robotics environment across general coding harnesses with automated trajectory and environment auditing, allowing RL to orchestrate the model's native reasoning, coding, and control priors through closed-loop physical feedback. Trained purely in simulation, $η_0$-RL lifts multi-simulator success from 11.2% to 79.3%, generalizes zero-shot across perturbations, coding harnesses, unseen simulators, and physical robot platforms (including an unseen dual-arm embodiment), exhibits emergent physical self-debugging, and improves general spatial reasoning and coding over the base model.",
+    "authors": [
+      "OpenETA Team"
+    ],
+    "published": "2026-12-28T18:29:10+00:00",
+    "updated": "2026-12-28T18:29:10+00:00",
+    "url": "http://arxiv.org/abs/2612.45317v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45317v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45134v1",
+    "title": "Consciousness in the Light of a Theory of Brain Function",
+    "abstract": "This conceptual article argues that consistency is a central principle of brain function and a bridge between neural activity and consciousness. Drawing on the Cooperative Net Architecture, it describes how mutually supportive neural patterns can stabilize representations, link sensory information across modalities, and connect perception with action and behavioral goals. It proposes that consistency helps explain three features often associated with consciousness: coherence, as brain activity forms an integrated whole; intentionality, as internal representations mirror structure in the world; and purpose, as a behavioral drive system organizes activity around goals that support the organism's persistence. The article applies this framework to meaning, sentience, subjectivity, free will, and the possibility of machine consciousness. It argues that current large language models lack the recurrent cooperative connections, embodied interaction, and enduring drives required for the proposed form of functional competence. The account treats consciousness as arising from the organization of brain function rather than as a separate fundamental property, while presenting consistency as a common principle shaping stable structures in both brains and the wider world.",
+    "authors": [
+      "Christoph von der Malsburg"
+    ],
+    "published": "2026-12-28T16:48:39+00:00",
+    "updated": "2026-12-28T16:48:39+00:00",
+    "url": "http://arxiv.org/abs/2612.45134v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45134v1",
+    "categories": [
+      "q-bio.NC",
+      "cs.AI"
+    ],
+    "primary_category": "q-bio.NC"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45130v1",
+    "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+    "abstract": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control. We introduce S$^2$Ctrl, a speculative steering framework for non-blocking vision-language-action (VLA) control. While the VLA continuously executes actions, S$^2$Ctrl employs an independent VLM for asynchronous lookahead reasoning and a lightweight Cross-Temporal Semantic Alignment (CTSA) module to selectively apply external steering signals based on the current execution state. With both foundation models frozen, S$^2$Ctrl trains only 1.71M parameters, enabling concurrent reasoning and execution without blocking the control loop. Across 10,000 paired episodes on LIBERO and LIBERO-Pro, S$^2$Ctrl improves the average success rate of $π_{0.5}$ by 3.31 percentage points across four generalization perturbations -- including an average gain of 7.15 percentage points under position and task perturbations -- while maintaining comparable in-distribution performance. Ablation studies further show that CTSA reduces harmful interventions by 90.4%. Moreover, S$^2$Ctrl transfers across VLMs and VLA implementations without retraining, offering a lightweight, non-blocking, and transferable paradigm for coordinating independently pretrained VLMs and VLAs.",
+    "authors": [
+      "Chujie Wang",
+      "Yuhao Pan",
+      "Sibo He",
+      "Zien Wang",
+      "Wenchao Xu",
+      "Xi Chen",
+      "Chu He"
+    ],
+    "published": "2026-12-28T16:42:32+00:00",
+    "updated": "2026-12-28T16:42:32+00:00",
+    "url": "http://arxiv.org/abs/2612.45130v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45130v1",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45040v1",
+    "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+    "abstract": "Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume. Existing policies remain constrained by noisy, unaligned multi-source trajectories that cap pretraining quality, closed language-only interfaces isolated from planning agents, and stateless or linearly growing history mechanisms that break down over extended horizons. We propose AlphaBrain 2.0, an embodied foundation model pairing a vision-language backbone with a geometry-aware flow-matching action expert via two-stage pretraining. First, to raise the pretraining ceiling, an end-to-end data pipeline cleans, finely annotates, and aligns heterogeneous robot, handheld, egocentric, and simulation demonstrations into a unified cross-embodiment state-action space with statistics-guided mixing. Second, to scale alongside frontier foundation models and planning agents, Harness-friendly conditioning natively accepts diverse prompts (subtask instructions, spatial goals, and visual subgoals) for hierarchical collaboration and asynchronous intervention. Third, we introduce SynapMem, a decoupled fast-weight episodic memory that compresses interaction history into a fixed-size state for ultra-long-horizon memory at strictly $O(1)$ per-step cost, paired with online uncertainty monitoring for safe execution. Fine-tuned from a single pretrained checkpoint without architectural changes, AlphaBrain 2.0 achieves state-of-the-art manipulation performance, ranking first on RoboTwin 2.0 (93.2%), RoboCasa365 (64.7%), and RoboDojo (46.8% success, 50.87 score) as of December 23, 2026. It also reaches 98.3% on LIBERO and 77.50% mean success on real-world AlphaBot 2 tasks, while SynapMem lifts closed-loop success under partial observability to 2.43x over a memoryless baseline at flat runtime cost.",
+    "authors": [
+      "AI2 Robotics XLab Team"
+    ],
+    "published": "2026-12-28T15:47:54+00:00",
+    "updated": "2026-12-28T15:47:54+00:00",
+    "url": "http://arxiv.org/abs/2612.45040v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45040v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45039v1",
+    "title": "Assessing Embodiment of an Ankle Exoskeleton: Can Wearable Robotic Assistance Preserve Agency?",
+    "abstract": "Wearable robots assist movement and support motor rehabilitation. Their effectiveness depends not only on mechanical performance but on how naturally users perceive and integrate the device into their own body, a phenomenon known as embodiment. Despite the relevance of embodiment, and while this phenomenon has been widely studied in humans, assessing it in assistive devices remains open, and no standardized framework exists to assess it objectively in exoskeletons. Here, we describe an experimental paradigm to assess embodiment, i.e., agency and body ownership, in lower-limb exoskeletons. To this end, we evaluated a prototype ankle exoskeleton on healthy subjects across four control modes (Active, Passive, Assistive, Resistive), spanning different levels of voluntary participation and robotic intervention. The proposed experimental paradigm combines implicit measures, Temporal Binding as an agency-related metric and Joint Position Matching as a sensorimotor performance metric, with subjective measures via Likert-scale ratings of the sense of agency and body ownership. Results show that Assistive control may preserve implicit agency comparable to self-generated movements (Active condition), indicating that robotic assistance could be integrated into the sensorimotor loop without disrupting the sense of agency. However, increased subjective agency in Resistive control with a lower temporal-binding effect suggests different embodiment effects between the user's implicit and explicit experience, which should be considered depending on the application. These findings provide a first step toward a systematic assessment of embodiment in exoskeletons, with implications for designing devices that are more intuitive, effective and better accepted by users.",
+    "authors": [
+      "Paula Ferreira González",
+      "Iván Ortiz",
+      "Andrés Chavarrias",
+      "Giovanni Corvini",
+      "Juan C Moreno",
+      "David Rodriguez-Cianca",
+      "Pablo Lanillos"
+    ],
+    "published": "2026-12-28T15:47:12+00:00",
+    "updated": "2026-12-28T15:47:12+00:00",
+    "url": "http://arxiv.org/abs/2612.45039v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45039v1",
+    "categories": [
+      "cs.RO",
+      "cs.HC"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.45000v1",
+    "title": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
+    "abstract": "General-terrain humanoid locomotion requires coordinated control to accommodate diverse terrain constraints, such as elevation changes, obstacles, and overhead clearances. When learning behaviors that satisfy such diverse conditions, two challenges arise: first, conflicting control constraints across terrains can hinder optimization and potentially yield suboptimal behavior; second, the bilateral morphology of humanoids creates redundancy in skill acquisition, as behaviors for contralateral limbs may need to be learned independently despite their underlying symmetry. We present Bi-HAM, a modular architecture that integrates terrain-conditioned network adaptation with bilateral equivariance. A geometry-conditioned router composes layerwise network parameters from learned modules, facilitating parameter reuse across related behaviors and specialization to distinct terrain constraints. We enforce bilateral equivariance by sharing block-level modules across contralateral components and ensuring that routing predictions interchange under reflection. To facilitate training, we additionally develop a procedural terrain generator that combines geometric factors into diverse terrain configurations. Together, the resulting framework accelerates skill acquisition across diverse terrains, with Bi-HAM surpassing the terrain-traversal proficiency of conventional monolithic architectures using one-third as many training interactions. In real-world experiments on a G1 humanoid, the policy succeeds in 73 of 80 isolated-terrain trials (91.25%) across eight terrain categories and five chained-course trials. These results demonstrate efficient learning of versatile humanoid locomotion and transfer to diverse real-world terrain.",
+    "authors": [
+      "Yoonyoung Cho",
+      "Dongjae Moon",
+      "Beomjoon Kim"
+    ],
+    "published": "2026-12-28T15:22:31+00:00",
+    "updated": "2026-12-28T15:22:31+00:00",
+    "url": "http://arxiv.org/abs/2612.45000v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45000v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO"
+  }
+]
