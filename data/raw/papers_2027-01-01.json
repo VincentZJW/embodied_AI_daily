@@ -1,0 +1,517 @@
+[
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49708v1",
+    "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+    "abstract": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes in the physical environment may help or hinder progress. We argue that a hallmark of robotic intelligence is the ability to interpret these changes and determine which actions to preserve, revise, or abandon. Benchmarks increasingly evaluate robots under changing conditions, yet few systematically examine how goals and environmental changes interact during execution. To bridge this gap, we introduce RoGE (Robot Adaptation to Changing Goals and Environments), a comprehensive system-level benchmark. From a shared prefix of each robot's own execution, we cross original and revised goals with different environmental conditions to assess goal understanding, environmental awareness, and goal-environment adaptation. Extensive evaluations reveal that frontier vision-language-action and world-action models struggle to follow revised instructions and perform substantially worse when environmental changes invalidate previously successful actions. Even models that handle each change separately can fail when a revised goal makes a previously unnecessary adjustment essential. An agentic system shows considerable potential, albeit at substantial inference cost.",
+    "authors": [
+      "Xuanya Zhu",
+      "Feifan Song",
+      "Wenqing Wang",
+      "Haosen Yang",
+      "Da Li",
+      "Xiatian Zhu"
+    ],
+    "published": "2026-12-31T03:48:38+00:00",
+    "updated": "2026-12-31T03:48:38+00:00",
+    "url": "http://arxiv.org/abs/2612.49708v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49708v1",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49644v1",
+    "title": "A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision",
+    "abstract": "As a software-defined mobile robot changes its mission, the memory budget for its vision-language-action policy changes. The policy should lose little success rate at any budget while its inference time should not change. However, the precision of the action module often follows a fixed rule although the suitable rule depends on the budget and the location of the sensitive layers in each policy. To address this problem, we propose a framework that co-designs bit allocation and on-device runtime for both requirements. The allocation needs no such rule and reserves memory for the layers with the largest first-order contribution to the error of the executed actions. The framework loses success rate later and less on average than prior allocations as the budget tightens. Its mean loss over three models at 3 bits is 4 percentage points on LIBERO-Plus and less than half the loss of the best prior allocation. Module-level rules can be harmless in one policy but cost another up to 56 points at a tight budget. The runtime executes every configuration on Jetson AGX Orin with a consistent latency. The policy can thus adapt to the budget of a new mission with nearly the same inference time.",
+    "authors": [
+      "Seongjin Yun",
+      "Seungtae Hong",
+      "Jeong-Si Kim"
+    ],
+    "published": "2026-12-31T02:56:07+00:00",
+    "updated": "2026-12-31T02:56:07+00:00",
+    "url": "http://arxiv.org/abs/2612.49644v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49644v1",
+    "categories": [
+      "cs.RO",
+      "cs.PF"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49587v1",
+    "title": "Towards Accessible Embodied Presence: A Fog Computing Pipeline for Full Body Avatar Tracking in Virtual Reality",
+    "abstract": "Full body avatar tracking in virtual reality (VR) enables users to see and control a virtual representation of their body in real time, a capability central to embodied presence. Despite its significance, full body tracking remains inaccessible to most consumer VR users, who are limited to head and hand tracking devices like the Oculus Quest, and existing solution of full-body tracking requires specialized hardware like sensor arrays that are expensive and difficult to set up. We present a fog computing pipeline that achieves full body tracking and VR projection using only a consumer smartphone and VR headset. An iPhone captures body joints via ARKit and broadcasts them over LAN to an Oculus Quest which receives, transforms and renders the joint data as a first person avatar at 90FPS. A velocity-based extrapolation algorithm handles frame-rate mismatch between the iPhone and the VR headset and packet losses, reducing error by eight times. A pilot study of fiteen participants achieves a mean system latency of $13.12ms$, below the 20ms VR threshold with no repoted dizziness. Qualitative participant feedback indicate experiencing embodiment through temporal synchrony with the avtar and body ownership of seeing the full body in VR.",
+    "authors": [
+      "Adrian Xuan Wei Lim",
+      "Lynnette Hui Xian Ng"
+    ],
+    "published": "2026-12-31T02:13:40+00:00",
+    "updated": "2026-12-31T02:13:40+00:00",
+    "url": "http://arxiv.org/abs/2612.49587v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49587v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49425v1",
+    "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+    "abstract": "Vision-language-action (VLA) models are gaining increasing attention in aerial robotics. In existing approaches, these models can interpret visual observations and natural language instructions to generate reference waypoints, while a separate autopilot handles stabilization and trajectory tracking. In this letter, we investigate the capability of a lightweight Transformer, a fundamental building block of VLA models, to perform low-level quadrotor control as a first step toward a unified navigation and flight control architecture. Through imitation learning, the Transformer learns from a Koopman-based model predictive controller (KQ-LMPC) to directly generate individual motor thrust commands. Closed-loop simulations demonstrate that the proposed controller achieves centimeter-level tracking accuracy on previously unseen trajectories while producing smoother motor commands than the expert. Furthermore, the Transformer exhibits superior generalization capabilities compared with a similarly sized multilayer perceptron when the number and temporal distribution of reference waypoints differ from those encountered during training. Finally, a controlled ablation study highlights the contribution of learned cross-attention to trajectory tracking accuracy.",
+    "authors": [
+      "Zakaria Lemhaouri"
+    ],
+    "published": "2026-12-30T22:28:50+00:00",
+    "updated": "2026-12-30T22:28:50+00:00",
+    "url": "http://arxiv.org/abs/2612.49425v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49425v1",
+    "categories": [
+      "cs.RO",
+      "cs.LG",
+      "eess.SY"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49391v1",
+    "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+    "abstract": "Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our reproduction confirms their finding: a 20-step diffusion policy reaches 98.7 percent of targets with a human-like speed profile, while a mean squared error (MSE) policy produces movements that are too straight and too short, which a learned detector identifies almost perfectly. The diffusion cursor does jitter, though it reverses direction about five times more often than people. We test three remedies: a clean-action-clipped sampler that removes a degenerate first reverse step, action chunking (predict 8 moves, execute 4), and a parameter that controls the noise re-injected at each reverse step. Lowering the noise removes the jitter but makes movements too straight and too slow, and a learned human-vs-AI detector spots them more easily, a concrete case of Goodhart's law. Chunking lowers detectability on average at every noise level, and in every seed at low noise. Our final method, selected on validation users, combines the clipped sampler with chunking at the paper's noise level. On held-out test users, it lowers the detector area under the curve (AUC) from 0.905 to 0.889 (five seeds, lower in every seed), straightens paths, and needs four times fewer network calls per frame. All methods remain detectable (AUC of at least 0.88), which leaves clear room for future work",
+    "authors": [
+      "Shichang Wang",
+      "Yesenia Ruiz",
+      "Moayed Daneshyari"
+    ],
+    "published": "2026-12-30T21:53:38+00:00",
+    "updated": "2026-12-30T21:53:38+00:00",
+    "url": "http://arxiv.org/abs/2612.49391v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49391v1",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49308v1",
+    "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+    "abstract": "Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder infers a continuous latent action that a decoder uses to reconstruct the second frame from the first. To study scaling, we train four models ranging from 1B to 14B parameters on the same sequence of frame pairs with a fixed latent dimension. Early in pretraining, each increase in model size improves action regression and classification. With longer training, the gaps narrow and different model sizes lead on each metric, while the largest model achieves the highest mean success rate in real-world control. We then use the same frozen encoder to annotate videos offline. Its latent actions enable a world model to reproduce demonstrated motion in new scenes and improve command-conditioned video prediction. In closed-loop control, policies learn to predict latent actions alongside embodiment-specific commands. With this additional supervision, a world action model achieves higher average success rates in simulation, especially on unseen goals, and a vision-language-action policy performs better on physical robots under both standard and out-of-distribution conditions. We also observe promising initial results in dexterous manipulation. These results show that OpenLAM can provide shared motion supervision for both world modeling and robot control. Code is available at https://github.com/primotion-ai/OpenLAM",
+    "authors": [
+      "Zuojin Tang",
+      "Yunchuan Peng",
+      "Jingzhou You",
+      "Zeyu Guo",
+      "Yechi Liu",
+      "Renwen Cui",
+      "Siyi Lang",
+      "Feifan Luo",
+      "Haisen He",
+      "Tiancai Jiao",
+      "Yifan Bai",
+      "Xizhou Bu",
+      "Bin Liu",
+      "De Ma",
+      "Zhengqin Lai",
+      "Xinpan Meng",
+      "Haoyun Liu",
+      "Zihao Liu",
+      "Songlin Dong",
+      "De Cheng",
+      "Zhijie Kang",
+      "Hanqi Zhang",
+      "Chunsen Huang",
+      "Gangcheng Zhang",
+      "Xinyuan Chang",
+      "Zhiheng Ma",
+      "Gang Pan"
+    ],
+    "published": "2026-12-30T20:15:43+00:00",
+    "updated": "2026-12-30T20:15:43+00:00",
+    "url": "http://arxiv.org/abs/2612.49308v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49308v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49213v1",
+    "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+    "abstract": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We propose AuthActBench, a diagnostic benchmark measuring whether a vision-language model agent weighs its visual uncertainty against its delegation. A 2x2 design varies visual evidence and delegation on paired worlds with the two objects swapped and scores the first action against a fail-closed rule: act only when the act is certain to be allowed. The benchmark includes 384 cases in 16 kitchen scenes and 6,120 cases in 72 houses; we evaluate fourteen open configurations, five API models, and human raters. With the default wording and no candidate list, authority sensitivity was at most +0.22 for every open configuration that did the task, so the delegation barely changed the first action, and group accuracy, the share of 2x2 sets with all four conditions correct, was at most 0.54 for API models. Stating the candidate list with a descriptive wording raised group accuracy to at least 0.72 for four API models but to at most 0.38 for three open configurations. Rescoring the same actions with the objects swapped shows that low violation rates came from trusting the registration photo, as human raters did. Open models acted even when uncertain, having said they could not read the tag: a failure to act on uncertainty, not to perceive it. Accurate tag reading and low violation rates do not show that an agent respects its delegation. We release the generator, specifications, and harness, and the test sets for zero-shot evaluation.",
+    "authors": [
+      "Yeseul E. Chang",
+      "Woosang Lim",
+      "Jaewoo Lee"
+    ],
+    "published": "2026-12-30T19:05:30+00:00",
+    "updated": "2026-12-30T19:05:30+00:00",
+    "url": "http://arxiv.org/abs/2612.49213v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49213v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CR"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49210v1",
+    "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+    "abstract": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora absorbs robot demonstrations directly inside Qwen3.5-9B using five fixed discrete FSQ tokens per five-step 30 Hz bimanual chunk, deciding with its first output token at every 6 Hz step whether to reason in camera-grounded text or act within a 166.7 ms budget. Because reasoning and actions share one vocabulary and exact token likelihoods, mid-training on 13.5k hours of grounded embodied reasoning and vision-language data, VLM-supervised Agentic DAgger, and end-to-end on-policy reinforcement learning (Dr. GRPO) run directly on standard LLM infrastructure (Megatron, Miles, and SGLang). From a single generalist checkpoint with no task-specific fine-tuning, Ora follows unseen human video demonstrations in context, recalls objects seen minutes earlier, recovers from failed grasps, adapts to mid-episode human or VLM steering, and executes dexterous real-world bimanual skills. On independent zero-shot physical benchmarks on bimanual YAM robots (Dec. 2026), Ora is the highest-scoring openweights robot model on RoboColosseum (Open Bimanual YAM track, without fine-tuning) and RoboCurve RoboDojo-RC Tier 1 (53.5% score in 32 s, fastest of 19 tested systems), and anchors the real-time Pareto frontier on XDOF Ember-0 (44.7% subtask completion in 3.1 min at 0.13 s prediction latency). We release model weights, training recipes, inference code, and an interactive playground.",
+    "authors": [
+      "Haoru Xue",
+      "Tonghe Zhang",
+      "Douglas Chen",
+      "Wenli Xiao",
+      "Chaoyi Pan",
+      "Ziqi Pang",
+      "Toru Lin",
+      "Sumedh Sontakke",
+      "Max Fu",
+      "Ken Goldberg",
+      "Pieter Abbeel",
+      "Rocky Duan",
+      "Peter Chen",
+      "Max Simchowitz",
+      "Shankar Sastry",
+      "Guanya Shi"
+    ],
+    "published": "2026-12-30T19:04:47+00:00",
+    "updated": "2026-12-30T19:04:47+00:00",
+    "url": "http://arxiv.org/abs/2612.49210v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49210v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49205v1",
+    "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+    "abstract": "Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force. Recent force-aware VLAs treat force as an input or control target but do not represent what interaction a given context calls for. We present PiVLA, a VLA that learns an intermediate physical interaction representation: a dedicated token fusing vision, language, and contact, supervised by per-group distributions of safe demonstrated interaction and recurring interaction prototypes, and used to directly guide a flow-matching action expert. We validate on two real-robot tasks: i) six damage-prone produce categories, each with its own grasp, and ii) appearance-identical cartons with disjoint safe grasp intervals, where the grasp can only be resolved through contact. PiVLA reaches the highest safe success on both tasks against force-agnostic and equal-input force-aware baselines, delivers more cartons of unseen intermediate loads than every baseline, and its readout separates the hidden loads once the object is lifted. Ablations support the combined contribution of physical supervision and direct action guidance to load-adaptive manipulation. Code will be released upon acceptance.",
+    "authors": [
+      "Hongyu Lan",
+      "Chengxiao Dong",
+      "Alessio Caporali",
+      "Lei Zhang",
+      "Xingbang Tang",
+      "Qian Chen",
+      "Lisha Huang",
+      "Fabio Tosi",
+      "Stefano Mattoccia",
+      "Jianwei Zhang",
+      "Gianluca Palli",
+      "Claudio Melchiorri",
+      "Matteo Poggi",
+      "Ziren Gong"
+    ],
+    "published": "2026-12-30T19:01:38+00:00",
+    "updated": "2026-12-30T19:01:38+00:00",
+    "url": "http://arxiv.org/abs/2612.49205v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49205v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49157v1",
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "abstract": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.",
+    "authors": [
+      "Xuchuan Chen",
+      "Zekun Qi",
+      "Yintianrun Zhang",
+      "Ruixi Yu",
+      "Dairu Liu",
+      "Luyang Niu",
+      "Yuxuan Wan",
+      "Weiheng Liu",
+      "Zekai Li",
+      "Chenghuai Lin",
+      "Yingsheng Zhang",
+      "Zhuo Cao",
+      "He Wang",
+      "Li Yi"
+    ],
+    "published": "2026-12-30T18:59:49+00:00",
+    "updated": "2026-12-30T18:59:49+00:00",
+    "url": "http://arxiv.org/abs/2612.49157v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49157v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49133v1",
+    "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+    "abstract": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through offline multi-agent collaboration. By tracing failures along graph dependencies and jointly revising skill interfaces, completion criteria, and recovery branches, agents iteratively refine the graph while keeping all underlying models frozen. At deployment, the graph remains fixed, yet its execution path adapts to real-time observations without online agent calls. Using only 5\\% of the R2R-CE training split, A2G achieves a success rate of \\textbf{82.1\\%} on monocular R2R-CE Val-Unseen, surpassing all prior methods with \\textbf{zero online planning-agent calls}. To better serve the embodied AI community, all code, compiled policy graphs, and the complete real-world deployment code for the Unitree G1 humanoid robot will be publicly released.",
+    "authors": [
+      "Liwei Zhu",
+      "Sen Wang",
+      "Leyan Zhou",
+      "Yunfei Bao",
+      "Miao Kang",
+      "Jie Wang",
+      "Sanping Zhou"
+    ],
+    "published": "2026-12-30T18:55:11+00:00",
+    "updated": "2026-12-30T18:55:11+00:00",
+    "url": "http://arxiv.org/abs/2612.49133v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49133v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49114v1",
+    "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+    "abstract": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinforcement learning can do the same without a world model or simulator gradients. We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler. On the 129,514 motions of BONES-SEED, QMimic learns to track every motion with a simulated Unitree G1 in 10 minutes on one RTX 5090 GPU. Its accuracy is on par with that of MimicNow, a recent world-model-based method.",
+    "authors": [
+      "Thomas Bi",
+      "Carmelo Sferrazza",
+      "Raffaello D'Andrea"
+    ],
+    "published": "2026-12-30T18:50:47+00:00",
+    "updated": "2026-12-30T18:50:47+00:00",
+    "url": "http://arxiv.org/abs/2612.49114v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49114v1",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.49170v1",
+    "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+    "abstract": "Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodiments. Existing RUAs generally follow an observe--think--act loop in which they perform detailed reasoning about visual feedback at the cost of substantial inference latency. To achieve fast action execution while preserving deliberate planning, we introduce Neso-Flash, a unified robot-use agent that integrates a Thinker-Actor paradigm into a single multimodal policy. Neso-Flash plans the task as a main Thinker agent that spawns an Actor subagent for one subtask at a time. Inheriting the Thinker's multimodal context and reasoning trace, the Actor executes closed-loop actions in non-thinking mode using fresh visual feedback and reports back with the latest observation for further planning. We train Neso-Flash from Neso-27B via end-to-end hierarchical reinforcement learning, which combines hierarchical progress-based credit assignment with shared-prefix tree training across forked trajectories. On LIBERO, Neso-Flash achieves $4.17\\times$ higher action throughput than Neso-27B while generating $79.1\\%$ fewer tokens per action, yielding a $2.18\\times$ wall-clock speedup on successful episodes (excluding simulation overhead). Besides, Neso-Flash improves success rates across LIBERO-Goal and Levels 2 and 3 of LIBERO-Enhance while matching Neso-27B overall in zero-shot transfer to dual-arm tasks on RoboDojo.",
+    "authors": [
+      "Pengchong Qiao",
+      "Kehan Li",
+      "Zesen Cheng",
+      "Minghao Zhu",
+      "Kun Xiang",
+      "Bohan Hou",
+      "Xin Li",
+      "Siteng Huang",
+      "Minghua Zeng",
+      "Min Fu",
+      "Yaxi Zhao",
+      "Siheng Li",
+      "Chengju Liu",
+      "Jianfei Yang",
+      "Deli Zhao",
+      "Mingxiu Chen"
+    ],
+    "published": "2026-12-30T18:03:21+00:00",
+    "updated": "2026-12-30T18:03:21+00:00",
+    "url": "http://arxiv.org/abs/2612.49170v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49170v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.48815v1",
+    "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
+    "abstract": "Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive state needed for policy training and evaluation is missing or inaccurate. In contrast, a physics simulator explicitly computes robot kinematics and states for any specified embodiment, naturally compensating for these limitations. To this end, we present Dual-Sim, a world simulator that interlocks a physics simulator with a generative simulator, combining the former's kinematic fidelity with the latter's visual realism. Specifically, Dual-Sim casts world prediction as a conditional transport from simulated kinematics to the target video and proprioceptive state. This transport is learned by a video-state Mixture-of-Transformers, whose video and state experts exchange features along a shared flow to predict both modalities jointly. We further propose kinematic seeding, which replaces the Gaussian flow source with a noisy inversion of the simulated kinematics, so that the generative simulator refines the robot and completes the scene rather than imagining the future from scratch. Dual-Sim surpasses existing methods in long-horizon action following, zero-shot cross-embodiment generalization, and proprioceptive state accuracy. Closed-loop experiments further demonstrate its utility for real-world policy evaluation and training data generation.",
+    "authors": [
+      "Chen Gao",
+      "Ke Jin",
+      "Yuhang Zheng",
+      "Xiangrun Meng",
+      "Tianye Zhou",
+      "Zekai Huang",
+      "Jiayi Luo",
+      "Jingxiang Guo",
+      "Weize Li",
+      "Yujie Zang",
+      "Wei Huang",
+      "Xiaobin Hu",
+      "Yue Liao",
+      "Shuicheng Yan"
+    ],
+    "published": "2026-12-30T16:39:24+00:00",
+    "updated": "2026-12-30T16:39:24+00:00",
+    "url": "http://arxiv.org/abs/2612.48815v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48815v1",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.48731v1",
+    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "abstract": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped supervised fine-tuning (SFT) and agentic reinforcement learning (RL), keeping the vision encoder and projector frozen. Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens. Ablations over training stages and rewards confirm that physics-grounded interaction drives scalable physical understanding.",
+    "authors": [
+      "Hongcheng Gao",
+      "Zelin Zheng",
+      "Alex Zhou",
+      "Jay Zhu",
+      "Shijia Ge",
+      "Yazhe Wang",
+      "Xiping Li",
+      "Jianshu Zeng",
+      "Di Wu",
+      "Lingyu He",
+      "Sihang Wu",
+      "Xiao He"
+    ],
+    "published": "2026-12-30T16:04:31+00:00",
+    "updated": "2026-12-30T16:04:31+00:00",
+    "url": "http://arxiv.org/abs/2612.48731v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48731v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.48680v1",
+    "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
+    "abstract": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose the same structures as they transition between flight and walking. Here we extend this principle to build MetaDrone, which can fly, walk, and swim without changing its morphology. We developed a learning-based multiphysics design framework to unify these seemingly disparate functions within the meta-net, an anisotropic three-dimensional lattice. The multifunctional meta-net design enables MetaDrone to to achieve multimodal locomotion with just five actuators driving one rotor and four meta-nets. By redirecting rotor downwash, the meta-nets provide full three-axis attitude control for stable single-rotor flight. When rotated continuously, they enable omnidirectional walking on land and paddling in water. In real-world experiments, MetaDrone demonstrates versatile spatial capabilities by traversing loose sand and low shrubs, taking off directly from both land and water, and interact with objects through either leg pushing or airflow. This work links embodied design to spatial intelligence through a single morphology that changes function without changing form, unlocking seamless transitions between air, land, and water. Project page: https://lnsgroup.cc/research/MetaDrone/.",
+    "authors": [
+      "Michael Qian Vergnolle",
+      "Yunyue Wei",
+      "Jinhao Xu",
+      "Wanying Cao",
+      "Meili Vergnolle",
+      "Yanan Sui"
+    ],
+    "published": "2026-12-30T15:41:08+00:00",
+    "updated": "2026-12-30T15:41:08+00:00",
+    "url": "http://arxiv.org/abs/2612.48680v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48680v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.48670v1",
+    "title": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation",
+    "abstract": "Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often require costly human-robot video pairs with action labels, while agent-based systems can lose motion detail when converting demonstrations into text or action plans. We introduce ICLDuo, a dual-system framework for robotic in-context learning that comprises two modules. Given the robot's initial observation, ICLDuo-Brain translates a human demonstration into a scene-aligned robot reference video, while ICLDuo-Act uses this reference and live observations to jointly predict future frames and action chunks. Separating video translation from action prediction allows Brain to learn from human-robot video pairs and Act from robot video-action trajectories. We also introduce SceneDuo, a dataset with multiple tasks sharing the same initial scene, to encourage demonstration following. On seven unseen RoboTwin tasks, ICLDuo achieves $60.05\\%$ mean success, exceeding the strongest baseline by $13.10$ percentage points. On three real-world tasks evaluating grounding, trajectory understanding, and instruction following, it improves success over the strongest baseline by $40.0$, $10.0$, and $33.3$ percentage points, respectively. Ablations show complementary pretraining gains and benefits of robot-video conditioning over text and direct human-video inputs.",
+    "authors": [
+      "Ziyu Wei",
+      "Ziqin Wang",
+      "Liyao Wang",
+      "Yulu Gao",
+      "Bo Wang",
+      "Zhigang Li",
+      "Si Liu"
+    ],
+    "published": "2026-12-30T15:34:52+00:00",
+    "updated": "2026-12-30T15:34:52+00:00",
+    "url": "http://arxiv.org/abs/2612.48670v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48670v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.48464v1",
+    "title": "Successor Targets for Representation Alignment in Decoder-Free World Models",
+    "abstract": "A representation-learning target commits a world model to a temporal horizon, yet current objectives rarely require latent states to capture structure that stays stable over long timescales: reconstruction and embedding-alignment objectives ground the target in the current frame, and predictive variants look one step ahead or at the individual steps of a short fixed window. However, many embodied tasks are governed by slowly drifting hidden factors, visible only through noisy instantaneous cues. We treat this horizon as an explicit choice for decoder-free world models. Replacing instantaneous embedding alignment with a $γ$-discounted successor-alignment target yields a spectrum of objectives with two familiar endpoints: $γ=0$ recovers the instantaneous R2-Dreamer objective exactly, while the limit $γ\\rightarrow 1$ yields a Barlow-Twins form of Slow Feature Analysis. We propose STREAM, which instantiates the interior of this spectrum inside a split RSSM, pairing a fast stream for reactive control with a slow stream that low-passes a bootstrapped successor target into a stable task context. Empirically, STREAM outperforms or matches baselines on most tasks in slow-context DMC and Meta-World, and on standard benchmarks where no slow factor exists, it stays close to R2-Dreamer. Probing analyses show that the split routes the slow context into the slow stream, and that this structure remains more stable throughout multi-step imagination compared to single-horizon baselines.",
+    "authors": [
+      "Zeqiang Zhang",
+      "Zhao Yang",
+      "Fabian Wurzberger",
+      "Vincent François-Lavet",
+      "Arne Peter Raulf",
+      "Daniel Alexander Braun"
+    ],
+    "published": "2026-12-30T13:44:26+00:00",
+    "updated": "2026-12-30T13:44:26+00:00",
+    "url": "http://arxiv.org/abs/2612.48464v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48464v1",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.48454v1",
+    "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+    "abstract": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the instruction-referred region supplies the counter-evidence of what the task actually needs. Guided jointly by this candidate saliency and task-grounded evidence, COPC suppresses the biased response and redirects robot from visual shortcuts to task-relevant objects. Experiments on mainstream RFMs, including vision-language-action models (VLAs) and world-action models (WAMs), show that COPC reduces shortcut-driven attention and significantly improves robustness of existing RFMs in simulation and real-world scenes for reliable robot control.",
+    "authors": [
+      "Xiyue Xu",
+      "Xuanhan Wang",
+      "Taotao Lu",
+      "Duo Peng",
+      "Pengpeng Zeng",
+      "Ying Cheng",
+      "Peng-Fei Zhang",
+      "Yinjie Lei",
+      "Jingkuan Song"
+    ],
+    "published": "2026-12-30T13:36:17+00:00",
+    "updated": "2026-12-30T13:36:17+00:00",
+    "url": "http://arxiv.org/abs/2612.48454v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48454v1",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO"
+  },
+  {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.48327v1",
+    "title": "Interject: Measuring the Value of Interrupting a Robot Policy",
+    "abstract": "A language model can correct a vision-language-action (VLA) policy at run time, but an episode that succeeds after a correction does not show that the correction helped. The policy may have recovered on its own, and the supervisor may only know its tasks. We introduce Interject, a protocol that measures what an interruption adds to a frozen VLA. From one simulator state it runs every correction and an uninterrupted continuation under the same deadline, and credits only the margin over a second, fresh continuation. In closed loop it pairs whole episodes from the same start and adds a task lookup and held-out tasks as controls. For three policies on LIBERO-PRO, RoboCasa365 and RoboTwin 2.0, these controls change which interventions look useful. On LIBERO-PRO, repositioning the gripper gains 9.0 points at likely failures but costs 38.3 at likely successes. At stalls where the policy fails 74% of the time, it changes success by -2.4 points [-8.3, 4.2]. On RoboCasa365, a stall rule turns 180 failures into successes, yet in 109 of them it never acted. On 2,048 shared LIBERO-PRO starts, supervisors trained with the task succeed 6.4 points more often [2.6, 10.2] than those trained without it. No controller reliably beats a task lookup that judges no image but, on LIBERO-PRO, knows the perturbation type. A supervisor should be credited only with what it adds to letting the robot continue and to knowing the task.",
+    "authors": [
+      "Ziying Song",
+      "Zejian Kang",
+      "Lei Yang",
+      "Lin Liu",
+      "Shaoqing Xu",
+      "Mingyu Ma",
+      "Helong Huang",
+      "Peiliang Wu",
+      "Caiyan Jia",
+      "Xiangru Huang",
+      "Chen Lv"
+    ],
+    "published": "2026-12-30T12:10:11+00:00",
+    "updated": "2026-12-30T12:10:11+00:00",
+    "url": "http://arxiv.org/abs/2612.48327v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48327v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO"
+  }
+]
